@@ -12,8 +12,12 @@
     setTimeout(() => body.classList.add('is-ready'), reduce ? 0 : 650);
   };
   if (reduce) ready();
-  else window.addEventListener('load', () => setTimeout(ready, 900), { once: true });
-  setTimeout(() => body.classList.contains('is-loading') && ready(), 3500); // sicurezza
+  else {
+    const logo = document.querySelector('.hero__logo img');
+    const go = () => setTimeout(ready, 900);
+    if (logo.complete) go(); else { logo.addEventListener('load', go, { once: true }); logo.addEventListener('error', go, { once: true }); }
+  }
+  setTimeout(() => body.classList.contains('is-loading') && ready(), 2500); // sicurezza
 
   const y = $('[data-year]'); if (y) y.textContent = new Date().getFullYear();
 
