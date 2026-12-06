@@ -1,0 +1,73 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><title>isa design · Flyer A5</title>
+<style>{{CSS}}
+@page { size: 154mm 216mm; margin: 0; }
+.page { width: 154mm; height: 216mm; padding: 13mm; }  /* 3mm bleed + 10mm safe */
+.top { display: flex; justify-content: space-between; align-items: center; }
+.top .logo { width: 30mm; color: var(--plum); }
+.h1 { margin-top: 15mm; font-family: var(--serif); font-weight: 300; font-size: 37pt; line-height: 1.02; letter-spacing: -.025em; }
+.h1 em { color: var(--mauve); }
+.lead { margin-top: 6mm; width: 98mm; font-size: 9.6pt; line-height: 1.55; }
+.arches { position: absolute; left: 13mm; right: 13mm; bottom: 24mm; height: 78mm; display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 4mm; align-items: end; }
+.arches div { overflow: hidden; height: 100%; }
+.arches div:nth-child(1), .arches div:nth-child(3) { height: 80%; }
+.arches .a { border-radius: 999px 999px 0 0; } .arches .c { border-radius: 999px; }
+.foot { position: absolute; left: 13mm; right: 13mm; bottom: 13mm; display: flex; justify-content: space-between; font-size: 7.4pt; letter-spacing: .02em; }
+.foot b { font-weight: 500; }
+
+.back { padding-top: 15mm; }
+.back .texture { position: absolute; left: -20mm; top: 72mm; width: 200mm; transform: rotate(-4deg); color: var(--lilac); opacity: .07; }
+.back .eyebrow { color: var(--lilac); }
+.back h2 { font-family: var(--serif); font-weight: 300; font-size: 25pt; line-height: 1.05; letter-spacing: -.02em; margin: 3mm 0 7mm; }
+.back h2 em { color: var(--lilac); }
+.svc { list-style: none; border-top: .25mm solid rgba(217,201,219,.35); }
+.svc li { display: grid; grid-template-columns: 11mm 38mm 1fr; align-items: baseline; padding: 2.6mm 0; border-bottom: .25mm solid rgba(217,201,219,.35); }
+.svc .n { font-size: 7pt; color: var(--lilac); letter-spacing: .1em; }
+.svc .t { font-family: var(--serif); font-size: 14pt; font-weight: 300; }
+.svc .d { font-size: 8pt; color: rgba(251,247,250,.78); line-height: 1.4; }
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; margin-top: 10mm; position: relative; }
+.steps div { font-size: 7.6pt; line-height: 1.4; color: rgba(251,247,250,.8); }
+.steps b { display: block; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 12pt; color: var(--cream); margin-bottom: 1mm; }
+.steps span { display: block; font-size: 6.4pt; letter-spacing: .2em; color: var(--lilac); margin-bottom: 1.5mm; }
+.cta { position: absolute; left: 13mm; right: 13mm; bottom: 13mm; display: flex; justify-content: space-between; align-items: flex-end; }
+.cta h3 { font-family: var(--serif); font-weight: 300; font-size: 29pt; line-height: 1.02; letter-spacing: -.02em; }
+.cta h3 em { color: var(--lilac); }
+.cta ul { list-style: none; margin-top: 4mm; font-size: 8.4pt; line-height: 1.75; }
+.cta li { display: flex; align-items: center; } .ic { display: inline-block; width: 3.2mm; height: 3.2mm; margin-right: 2mm; color: var(--lilac); } .ic svg { width: 100%; height: 100%; display: block; }
+.cta .qrwrap { text-align: center; } .cta .qrwrap p { font-size: 5.6pt; letter-spacing: .22em; text-transform: uppercase; color: var(--lilac); margin-bottom: 2mm; }
+.cta .qr { width: 25mm; padding: 2.2mm; background: var(--cream); border-radius: 1.6mm; color: var(--plum); }
+</style></head><body>
+<section class="page bg-lilac">
+  <div class="top"><div class="logo">{{LOGO}}</div><p class="eyebrow" style="color:var(--plum)">Studio di design <i class="star">✦</i> dal 2020</p></div>
+  <h1 class="h1">Do vita al brand<br>che hai <em>sempre<br>sognato</em></h1>
+  <p class="lead">Branding, siti web e tutto ciò che serve per creare il tuo marchio, mettendo in risalto ciò che lo rende unico. Progettato con amore, pronto per la stampa.</p>
+  <div class="arches">
+    <div class="a"><img class="cover" src="{{IMG}}projects/p03-01.webp" alt="" style="object-position:40% 50%"></div>
+    <div class="a"><img class="cover" src="{{IMG}}projects/p02-01.webp" alt="" style="object-position:50% 60%"></div>
+    <div class="c"><img class="cover" src="{{IMG}}projects/p05-01.webp" alt="" style="object-position:50% 40%"></div>
+  </div>
+  <div class="foot"><span>Branding <i class="star">✦</i> Web design <i class="star">✦</i> Packaging <i class="star">✦</i> Social</span><b>@isadesignn</b></div>
+</section>
+<section class="page back bg-plum">
+  <div class="texture logo">{{LOGO}}</div>
+  <p class="eyebrow">Servizi</p>
+  <h2>Tutto ciò che serve<br>al tuo <em>brand</em></h2>
+  <ul class="svc">
+    <li><span class="n">01</span><span class="t">Branding</span><span class="d">Logo, palette, font e linee guida: un’identità che ti somiglia.</span></li>
+    <li><span class="n">02</span><span class="t">Web design</span><span class="d">Siti chiari e curati, belli da vedere anche da smartphone.</span></li>
+    <li><span class="n">03</span><span class="t">Packaging</span><span class="d">Scatole, etichette e shopper che fanno venire voglia di aprirle.</span></li>
+    <li><span class="n">04</span><span class="t">Social media</span><span class="d">Template e contenuti coerenti con la tua identità.</span></li>
+    <li><span class="n">05</span><span class="t">Cancelleria</span><span class="d">Biglietti, carta intestata, flyer: file già pronti per la stampa.</span></li>
+  </ul>
+  <div class="steps">
+    <div><span>01</span><b>Ascolto</b>Parliamo di te, del tuo progetto e dei tuoi clienti.</div>
+    <div><span>02</span><b>Idea</b>Ricerca, moodboard e la direzione giusta.</div>
+    <div><span>03</span><b>Design</b>Sviluppo la proposta e la rifiniamo insieme.</div>
+    <div><span>04</span><b>Consegna</b>File finali per web e stampa, pronti all’uso.</div>
+  </div>
+  <div class="cta">
+    <div><h3>Creiamo il<br>tuo <em>brand?</em></h3>
+      <ul><li><span class="ic">{{I_MAIL}}</span>isaadesignn@gmail.com</li><li><span class="ic">{{I_IG}}</span>@isadesignn</li><li><span class="ic">{{I_WEB}}</span>isasdesign.github.io/portfolio</li></ul></div>
+    <div class="qrwrap"><p>Guarda i lavori</p><div class="qr">{{QR}}</div></div>
+  </div>
+</section>
+</body></html>

@@ -1,0 +1,270 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><title>isa design · Brand guidelines</title>
+<style>{{CSS}}
+@page { size: 297mm 210mm; margin: 0; }
+.page { width: 297mm; height: 210mm; padding: 18mm 20mm; }
+h2 { font-family: var(--serif); font-weight: 300; font-size: 34pt; line-height: 1.02; letter-spacing: -.02em; margin: 2mm 0 6mm; }
+h2 em { color: var(--mauve); } .bg-plum h2 em, .bg-plum .eyebrow { color: var(--lilac); }
+.lead { font-size: 10pt; line-height: 1.55; max-width: 95mm; }
+.foot { position: absolute; left: 20mm; right: 20mm; bottom: 9mm; display: flex; justify-content: space-between; font-size: 6.5pt; letter-spacing: .2em; text-transform: uppercase; color: var(--mauve); }
+.bg-plum .foot { color: var(--lilac); }
+.split { display: grid; grid-template-columns: 95mm 1fr; gap: 14mm; height: 100%; }
+.panel { border-radius: 2mm; position: relative; overflow: hidden; display: grid; place-items: center; }
+.lock { position: relative; color: var(--plum); }
+.lock .dsg { position: absolute; right: 2%; bottom: -30%; font-family: var(--serif); font-style: italic; font-weight: 300; }
+small.cap { display: block; font-size: 6.5pt; letter-spacing: .18em; text-transform: uppercase; color: var(--mauve); margin-top: 2mm; }
+
+/* cover */
+.cov .shape { position: absolute; background: var(--lilac-soft); opacity: .6; }
+.cov .s1 { width: 170mm; height: 170mm; right: -40mm; top: -70mm; border-radius: 50%; }
+.cov .s2 { width: 60mm; height: 100mm; left: 40mm; bottom: -40mm; border-radius: 999px 999px 0 0; }
+.cov .lock { width: 150mm; position: absolute; left: 73mm; top: 55mm; }
+.cov .lock .dsg { font-size: 46pt; bottom: -24mm; }
+.cov .t { position: absolute; left: 20mm; bottom: 18mm; font-family: var(--serif); font-weight: 300; font-size: 26pt; line-height: 1.05; }
+.cov .t em { color: var(--mauve); }
+.cov .r { position: absolute; right: 20mm; bottom: 18mm; text-align: right; font-size: 7pt; letter-spacing: .2em; text-transform: uppercase; line-height: 1.9; }
+
+/* values */
+.vals { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7mm; margin-top: 12mm; }
+.vals div { border-top: .3mm solid var(--plum); padding-top: 4mm; }
+.vals i { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 18pt; color: var(--mauve); }
+.vals b { display: block; font-family: var(--serif); font-weight: 300; font-size: 15pt; margin: 2mm 0 1.5mm; }
+.vals p { font-size: 8.4pt; color: var(--muted); line-height: 1.5; }
+.mission { font-family: var(--serif); font-weight: 300; font-size: 22pt; line-height: 1.2; max-width: 210mm; letter-spacing: -.01em; }
+.mission em { color: var(--mauve); }
+
+/* logo versions */
+.vers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5mm; margin-top: 4mm; }
+.vers .panel { height: 58mm; }
+.vers .panel .logo { width: 70%; }
+.vers2 { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 5mm; margin-top: 5mm; }
+.vers2 .panel { height: 52mm; }
+
+/* clearspace */
+.cs { position: relative; width: 150mm; height: 80mm; background: var(--lilac); border-radius: 2mm; display: grid; place-items: center; }
+.cs .box { position: relative; padding: 11mm; outline: .3mm dashed var(--mauve); }
+.cs .box .logo { width: 95mm; color: var(--plum); outline: .3mm solid rgba(139,94,135,.5); }
+.cs .x { position: absolute; width: 11mm; height: 11mm; display: grid; place-items: center; background: rgba(139,94,135,.25); font-family: var(--serif); font-style: italic; font-size: 10pt; color: var(--plum); }
+.min { display: flex; gap: 10mm; align-items: flex-end; margin-top: 8mm; }
+.min div { text-align: left; }
+
+/* misuse */
+.mis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5mm; margin-top: 8mm; }
+.mis .panel { height: 52mm; }
+.mis .panel::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top right, transparent calc(50% - .3mm), #C0392B calc(50% - .3mm), #C0392B calc(50% + .3mm), transparent calc(50% + .3mm)); opacity: .7; }
+.mis .logo { width: 70%; }
+.mis p { font-size: 8.4pt; margin-top: 2.5mm; }
+
+/* palette */
+.pal { display: grid; grid-template-columns: 2.2fr 1.3fr 1fr 1fr 1fr; gap: 4mm; margin-top: 6mm; height: 118mm; }
+.pal > div { border-radius: 2mm; padding: 6mm 5mm; display: flex; flex-direction: column; justify-content: flex-end; font-size: 7.6pt; line-height: 1.6; }
+.pal b { font-family: var(--serif); font-weight: 300; font-size: 17pt; display: block; margin-bottom: 2mm; line-height: 1.05; }
+.pal .pct { margin-top: 3mm; font-size: 6.5pt; letter-spacing: .18em; text-transform: uppercase; opacity: .8; }
+.note { font-size: 7.6pt; color: var(--muted); margin-top: 4mm; max-width: 230mm; }
+
+/* type */
+.types { display: grid; grid-template-columns: 1fr 1fr; gap: 12mm; margin-top: 4mm; }
+.types .big { font-size: 90pt; line-height: 1; letter-spacing: -.03em; }
+.types .f1 { font-family: var(--serif); font-weight: 300; }
+.types .f2 { font-family: var(--sans); font-weight: 400; letter-spacing: -.02em; }
+.types h3 { font-family: var(--serif); font-weight: 300; font-size: 18pt; margin: 2mm 0 1mm; }
+.types p { font-size: 8.6pt; color: var(--muted); line-height: 1.5; }
+.types .abc { font-size: 13pt; margin-top: 3mm; color: var(--plum); line-height: 1.4; }
+.hier { margin-top: 8mm; border-top: .3mm solid var(--plum); display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 6mm; padding-top: 4mm; }
+.hier span { font-size: 6.5pt; letter-spacing: .14em; text-transform: uppercase; color: var(--mauve); display: block; margin-bottom: 2mm; }
+
+/* elements */
+.els { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5mm; margin-top: 6mm; }
+.els .panel { height: 62mm; }
+.els p { font-size: 8.4pt; margin-top: 2.5mm; } .els p b { font-weight: 500; }
+.sh { background: var(--plum); }
+
+/* voice */
+.voice { display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; margin-top: 6mm; }
+.voice h3 { font-family: var(--serif); font-weight: 300; font-size: 16pt; margin-bottom: 3mm; }
+.voice ul { list-style: none; }
+.voice li { padding: 2.6mm 0; border-top: .25mm solid rgba(58,35,56,.2); font-size: 9pt; display: flex; gap: 3mm; }
+.voice li i { font-style: normal; color: var(--mauve); }
+.ex { background: var(--cream); border-radius: 2mm; padding: 5mm 6mm; margin-top: 4mm; font-size: 9pt; }
+.ex.no { opacity: .7; } .ex span { display: block; font-size: 6.5pt; letter-spacing: .18em; text-transform: uppercase; color: var(--mauve); margin-bottom: 1.5mm; }
+.ex q { font-family: var(--serif); font-weight: 300; font-size: 13pt; quotes: "“" "”"; }
+
+/* applications */
+.apps { display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 6mm; margin-top: 4mm; align-items: start; }
+.apps img { width: 100%; border-radius: 1mm; box-shadow: 0 2mm 6mm rgba(58,35,56,.18); }
+.apps .cards { display: grid; gap: 5mm; }
+.apps p { font-size: 7.6pt; color: var(--muted); margin-top: 2mm; }
+
+/* specs */
+table { width: 100%; border-collapse: collapse; margin-top: 6mm; font-size: 8.6pt; }
+th { text-align: left; font-weight: 500; font-size: 6.5pt; letter-spacing: .16em; text-transform: uppercase; color: var(--mauve); padding: 0 3mm 2.5mm 0; border-bottom: .3mm solid var(--plum); }
+td { padding: 3mm 3mm 3mm 0; border-bottom: .25mm solid rgba(58,35,56,.18); vertical-align: top; }
+td:first-child { font-family: var(--serif); font-size: 12pt; font-weight: 300; }
+</style></head><body>
+
+<section class="page cov bg-lilac">
+  <span class="shape s1"></span><span class="shape s2"></span>
+  <div class="lock"><div class="logo">{{LOGO}}</div><span class="dsg">design</span></div>
+  <p class="t">Brand<br><em>guidelines</em></p>
+  <p class="r">Identità visiva · 2026<br>Versione 1.0</p>
+</section>
+
+<section class="page bg-cream">
+  <p class="eyebrow">01 · L’essenza</p>
+  <h2>Chi è <em>isa design</em></h2>
+  <p class="mission">isa design dà vita al brand che hai sempre sognato: identità visive, siti web e materiali stampati <em>progettati con amore</em> e pronti per diventare reali.</p>
+  <div class="vals">
+    <div><i>01</i><b>Calore</b><p>Un tocco personale e umano, come la firma scritta a mano del logo.</p></div>
+    <div><i>02</i><b>Cura</b><p>Ogni dettaglio conta: dalla scelta della carta all’ultimo pixel.</p></div>
+    <div><i>03</i><b>Autenticità</b><p>Ogni brand è unico: lo raccontiamo per quello che è davvero.</p></div>
+    <div><i>04</i><b>Concretezza</b><p>Idee belle e realizzabili, con file pronti per web e stampa.</p></div>
+  </div>
+  <div class="foot"><span>isa design · Brand guidelines</span><span>02</span></div>
+</section>
+
+<section class="page bg-cream">
+  <div class="split">
+    <div><p class="eyebrow">02 · Il logo</p><h2>Una <em>firma</em> scritta a mano</h2>
+      <p class="lead">Il logo è la parola “isa” scritta in un unico tratto, morbido e continuo, come una firma. Il puntino della “i” è un cuore: è il segno che ogni progetto nasce con amore.</p>
+      <p class="lead" style="margin-top:4mm">Accanto al logo, la parola <em>design</em> in Fraunces corsivo completa il marchio. Il logo da solo si usa quando il contesto è già chiaro (social, firme, texture).</p>
+      <small class="cap" style="margin-top:8mm">File: logo-isa.svg (vettoriale)</small></div>
+    <div class="panel bg-lilac"><div class="lock" style="width:120mm; margin-top:-10mm"><div class="logo">{{LOGO}}</div><span class="dsg" style="font-size:38pt; bottom:-20mm">design</span></div></div>
+  </div>
+  <div class="foot"><span>isa design · Brand guidelines</span><span>03</span></div>
+</section>
+
+<section class="page bg-cream">
+  <p class="eyebrow">03 · Versioni del logo</p>
+  <h2>Colori e <em>combinazioni</em></h2>
+  <div class="vers">
+    <div><div class="panel bg-lilac"><div class="logo" style="color:var(--plum)">{{LOGO}}</div></div><small class="cap">Principale · prugna su lilla</small></div>
+    <div><div class="panel bg-plum"><div class="logo" style="color:var(--lilac)">{{LOGO}}</div></div><small class="cap">Negativo · lilla su prugna</small></div>
+    <div><div class="panel bg-cream" style="outline:.25mm solid var(--lilac)"><div class="logo" style="color:var(--plum)">{{LOGO}}</div></div><small class="cap">Prugna su crema / bianco</small></div>
+    <div><div class="panel bg-mauve"><div class="logo" style="color:#fff">{{LOGO}}</div></div><small class="cap">Bianco su malva o foto</small></div>
+  </div>
+  <div class="vers2">
+    <div><div class="panel bg-soft"><div class="lock" style="width:60%; margin-top:-6mm"><div class="logo">{{LOGO}}</div><span class="dsg" style="font-size:24pt; bottom:-12mm">design</span></div></div><small class="cap">Marchio completo · logo + design</small></div>
+    <div><div class="panel bg-soft"><div class="circle bg-lilac" style="width:36mm;height:36mm;display:grid;place-items:center"><div class="logo" style="width:28mm;color:var(--plum)">{{LOGO}}</div></div></div><small class="cap">Avatar · profili social e favicon</small></div>
+    <div><div class="panel bg-soft"><div class="heart" style="width:16mm;color:var(--plum)">{{HEART}}</div></div><small class="cap">Cuore · dettaglio decorativo</small></div>
+  </div>
+  <div class="foot"><span>isa design · Brand guidelines</span><span>04</span></div>
+</section>
+
+<section class="page bg-cream">
+  <div class="split">
+    <div><p class="eyebrow">04 · Spazi e dimensioni</p><h2>Lascialo <em>respirare</em></h2>
+      <p class="lead">Intorno al logo lascia sempre uno spazio libero pari ad <em>x</em>, l’altezza del cuore. In questa area non vanno testi, immagini o bordi.</p>
+      <div class="min">
+        <div><div class="logo" style="width:20mm;color:var(--plum)">{{LOGO}}</div><small class="cap">Stampa: min 20 mm</small></div>
+        <div><div class="logo" style="width:80px;color:var(--plum)">{{LOGO}}</div><small class="cap">Digitale: min 80 px</small></div>
+      </div>
+      <p class="lead" style="margin-top:6mm">Sotto queste misure il tratto diventa troppo sottile: usa l’avatar tondo.</p></div>
+    <div style="display:grid;place-items:center"><div class="cs"><div class="box"><span class="x" style="left:0;top:0">x</span><span class="x" style="right:0;bottom:0">x</span><div class="logo">{{LOGO}}</div></div></div></div>
+  </div>
+  <div class="foot"><span>isa design · Brand guidelines</span><span>05</span></div>
+</section>
+
+<section class="page bg-cream">
+  <p class="eyebrow">05 · Cosa evitare</p>
+  <h2>Usi <em>scorretti</em></h2>
+  <div class="mis">
+    <div><div class="panel bg-lilac"><div class="logo" style="color:var(--plum);transform:scaleX(1.45) scaleY(.75)">{{LOGO}}</div></div><p>Non deformare o schiacciare il logo.</p></div>
+    <div><div class="panel bg-lilac"><div class="logo" style="color:var(--plum);transform:rotate(-18deg)">{{LOGO}}</div></div><p>Non ruotarlo (tranne come texture di sfondo).</p></div>
+    <div><div class="panel" style="background:#F2C14E"><div class="logo" style="color:#2E86DE">{{LOGO}}</div></div><p>Non usare colori fuori dalla palette.</p></div>
+    <div><div class="panel"><img class="cover" src="{{IMG}}projects/p07-02.webp" alt="" style="position:absolute;inset:0"><div class="logo" style="color:var(--mauve);position:relative">{{LOGO}}</div></div><p>Non metterlo su foto confuse o con poco contrasto.</p></div>
+  </div>
+  <div class="foot"><span>isa design · Brand guidelines</span><span>06</span></div>
+</section>
+
+<section class="page bg-cream">
+  <p class="eyebrow">06 · Palette</p>
+  <h2>I colori di <em>isa</em></h2>
+  <div class="pal">
+    <div class="bg-lilac"><b>Lilla</b>HEX #D9C9DB<br>RGB 217 · 201 · 219<br>CMYK 13 · 21 · 4 · 0<span class="pct">Colore del brand · 50%</span></div>
+    <div class="bg-plum"><b>Prugna</b>HEX #3A2338<br>RGB 58 · 35 · 56<br>CMYK 71 · 83 · 55 · 74<span class="pct">Testi e contrasto · 20%</span></div>
+    <div class="bg-mauve"><b>Malva</b>HEX #8B5E87<br>RGB 139 · 94 · 135<br>CMYK 51 · 76 · 25 · 5<span class="pct">Accenti · 8%</span></div>
+    <div class="bg-soft"><b>Lilla chiaro</b>HEX #EFE4F0<br>RGB 239 · 228 · 240<br>CMYK 4 · 11 · 1 · 0<span class="pct">Forme e fondi · 7%</span></div>
+    <div class="bg-cream" style="outline:.25mm solid var(--lilac)"><b>Crema</b>HEX #FBF7FA<br>RGB 251 · 247 · 250<br>CMYK 1 · 3 · 1 · 0<span class="pct">Sfondi · 15%</span></div>
+  </div>
+  <p class="note">I valori CMYK sono calcolati con un profilo generico. Prima di stampare, convertili con il profilo della tipografia (es. Coated FOGRA39 / PSO Coated v3) e verifica il lilla su una prova colore: i toni chiari e polverosi cambiano molto da carta a carta. Se serve un Pantone, sceglilo sulla mazzetta a confronto con la prova.</p>
+  <div class="foot"><span>isa design · Brand guidelines</span><span>07</span></div>
+</section>
+
+<section class="page bg-cream">
+  <p class="eyebrow">07 · Tipografia</p>
+  <h2>Due voci, <em>un carattere</em></h2>
+  <div class="types">
+    <div><div class="big f1">Aa <em>Aa</em></div><h3>Fraunces</h3><p>Titoli, citazioni e parole da mettere in risalto. Peso Light (300); il corsivo si usa per una o due parole chiave, in colore malva.</p><p class="abc f1">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br><em>abcdefghijklmnopqrstuvwxyz</em> 0123456789</p></div>
+    <div><div class="big f2">Aa</div><h3 style="font-family:var(--sans);font-weight:400">DM Sans</h3><p>Testi, didascalie, contatti e piccole etichette in maiuscolo spaziato (tracking +220). Pesi Regular (400) e Medium (500).</p><p class="abc" style="font-family:var(--sans)">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789</p></div>
+  </div>
+  <div class="hier">
+    <div><span>Titolo</span><p style="font-family:var(--serif);font-weight:300;font-size:22pt;line-height:1">Brand con <em>anima</em></p></div>
+    <div><span>Etichetta</span><p class="eyebrow" style="font-size:7pt">Branding ✦ Web design</p></div>
+    <div><span>Testo</span><p style="font-size:9pt">Do vita al brand che hai sempre sognato, mettendo in risalto ciò che lo rende unico.</p></div>
+    <div><span>Font gratuiti</span><p style="font-size:9pt">Entrambi su Google Fonts, licenza OFL: si possono usare in stampa e sul web.</p></div>
+  </div>
+  <div class="foot"><span>isa design · Brand guidelines</span><span>08</span></div>
+</section>
+
+<section class="page bg-cream">
+  <p class="eyebrow">08 · Elementi grafici</p>
+  <h2>Forme <em>morbide</em></h2>
+  <div class="els">
+    <div><div class="panel bg-lilac"><div style="width:30mm;height:44mm;background:var(--plum)" class="arch"></div></div><p><b>Arco.</b> Cornice per foto e forme di sfondo.</p></div>
+    <div><div class="panel bg-lilac"><div style="width:38mm;height:38mm;background:var(--lilac-soft)" class="circle"></div></div><p><b>Cerchio.</b> Grandi forme tenui che escono dal bordo.</p></div>
+    <div><div class="panel bg-plum"><span style="font-size:44pt;color:var(--lilac)">✦</span></div><p><b>Stellina ✦.</b> Separatore tra parole chiave.</p></div>
+    <div><div class="panel bg-plum"><div class="logo" style="width:170%;color:var(--lilac);opacity:.12;transform:rotate(-4deg)">{{LOGO}}</div></div><p><b>Texture.</b> Il logo grande, ruotato di −4° e al 8–15% di opacità.</p></div>
+    <div><div class="panel bg-cream" style="outline:.25mm solid var(--lilac)"><p style="font-family:var(--serif);font-weight:300;font-size:22pt;line-height:1.05;text-align:center">Creiamo il<br>tuo <em style="color:var(--mauve)">brand?</em></p></div><p><b>Corsivo.</b> Una parola in Fraunces corsivo per dare emozione.</p></div>
+  </div>
+  <div class="foot"><span>isa design · Brand guidelines</span><span>09</span></div>
+</section>
+
+<section class="page bg-lilac">
+  <p class="eyebrow">09 · Tono di voce</p>
+  <h2>Come <em>parliamo</em></h2>
+  <div class="voice">
+    <div><h3>Siamo</h3><ul>
+      <li><i>✦</i>Calde e vicine: diamo del tu, come tra persone.</li>
+      <li><i>✦</i>Chiare: frasi brevi, niente gergo tecnico.</li>
+      <li><i>✦</i>Positive: parliamo di sogni e di risultati concreti.</li>
+      <li><i>✦</i>Bilingui: italiano ed español, con la stessa voce.</li></ul></div>
+    <div><h3>Esempi</h3>
+      <div class="ex"><span>Sì</span><q>Raccontami il tuo brand: lo costruiamo insieme.</q></div>
+      <div class="ex no"><span>No</span><q>Offriamo soluzioni di corporate identity end-to-end.</q></div>
+      <div class="ex"><span>Sì</span><q>I tuoi file nascono già pronti per la stampa.</q></div></div>
+  </div>
+  <div class="foot" style="color:var(--plum)"><span>isa design · Brand guidelines</span><span>10</span></div>
+</section>
+
+<section class="page bg-cream">
+  <p class="eyebrow">10 · Applicazioni</p>
+  <h2>Il brand <em>nel mondo</em></h2>
+  <div class="apps">
+    <div class="cards"><img src="file:///root/work/prev/trim/card1.png" alt=""><img src="file:///root/work/prev/trim/card2.png" alt=""><p>Biglietto da visita · 85 × 55 mm</p></div>
+    <div><img src="file:///root/work/prev/trim/flyer1.png" alt=""><p>Flyer A5 · fronte</p></div>
+    <div><img src="file:///root/work/prev/trim/bro1.png" alt=""><p>Brochure portfolio A5 · copertina</p></div>
+  </div>
+  <div class="foot"><span>isa design · Brand guidelines</span><span>11</span></div>
+</section>
+
+<section class="page bg-cream">
+  <p class="eyebrow">11 · Specifiche di stampa</p>
+  <h2>Pronti per la <em>tipografia</em></h2>
+  <table>
+    <tr><th>Supporto</th><th>Formato finito</th><th>Abbondanza</th><th>Pagine</th><th>Carta consigliata</th></tr>
+    <tr><td>Biglietto da visita</td><td>85 × 55 mm</td><td>3 mm per lato (file 91 × 61 mm)</td><td>Fronte / retro, 4+4</td><td>Patinata opaca 350–400 g, eventuale plastificazione soft touch</td></tr>
+    <tr><td>Flyer</td><td>A5 · 148 × 210 mm</td><td>3 mm per lato (file 154 × 216 mm)</td><td>Fronte / retro, 4+4</td><td>Patinata opaca 300 g</td></tr>
+    <tr><td>Brochure portfolio</td><td>A5 · 148 × 210 mm</td><td>3 mm per lato</td><td>16 pagine, punto metallico</td><td>Copertina 300 g opaca, interni 170 g opaca</td></tr>
+    <tr><td>Presentazione</td><td>16:9 · 1920 × 1080 px</td><td>Solo digitale</td><td>11 slide</td><td>PDF per email o schermo</td></tr>
+  </table>
+  <p class="note">Testi e elementi importanti restano ad almeno 4 mm dal taglio. I file CMYK sono convertiti con un profilo generico: chiedi alla tipografia il profilo corretto e fai una prova colore del lilla prima della tiratura.</p>
+  <div class="foot"><span>isa design · Brand guidelines</span><span>12</span></div>
+</section>
+
+<section class="page bg-plum">
+  <div class="logo" style="position:absolute;left:-30mm;top:60mm;width:360mm;color:var(--lilac);opacity:.08;transform:rotate(-4deg)">{{LOGO}}</div>
+  <p class="eyebrow" style="position:relative">Contatti</p>
+  <h2 style="font-size:60pt;position:relative;margin-top:10mm">Creiamo il<br>tuo <em>brand?</em></h2>
+  <p style="position:absolute;left:20mm;bottom:22mm;font-family:var(--serif);font-weight:300;font-size:15pt;line-height:1.6">isaadesignn@gmail.com<br>Instagram @isadesignn<br>isasdesign.github.io/portfolio</p>
+  <div class="qr" style="position:absolute;right:20mm;bottom:22mm;width:32mm;padding:3mm;background:var(--cream);border-radius:2mm;color:var(--plum)">{{QR}}</div>
+</section>
+</body></html>

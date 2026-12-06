@@ -1,0 +1,158 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><title>isa design · Portfolio 2026</title>
+<style>{{CSS}}
+@page { size: 154mm 216mm; margin: 0; }
+.page { width: 154mm; height: 216mm; padding: 15mm 15mm 15mm; }
+.folio { position: absolute; bottom: 9mm; font-size: 6.5pt; letter-spacing: .2em; color: var(--mauve); }
+.page.l .folio, .folio.l { left: 15mm; } .page.r .folio, .folio.r { right: 15mm; }
+h2 { font-family: var(--serif); font-weight: 300; letter-spacing: -.02em; line-height: 1.02; }
+h2 em { color: var(--mauve); }
+
+/* cover */
+.cover-p { display: flex; flex-direction: column; justify-content: space-between; }
+.cover-p .shape { position: absolute; background: var(--lilac-soft); opacity: .6; }
+.cover-p .s1 { width: 120mm; height: 120mm; right: -40mm; top: -45mm; border-radius: 50%; }
+.cover-p .s2 { width: 46mm; height: 80mm; left: 22mm; bottom: -30mm; border-radius: 999px 999px 0 0; }
+.cover-p .lock { position: relative; width: 112mm; margin: 50mm auto 0; color: var(--plum); }
+.cover-p .lock .dsg { position: absolute; right: 2mm; bottom: -15mm; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 36pt; }
+.cover-p .bottom { position: relative; display: flex; justify-content: space-between; align-items: flex-end; }
+.cover-p .bottom h1 { font-family: var(--serif); font-weight: 300; font-size: 30pt; letter-spacing: -.02em; line-height: 1; }
+.cover-p .bottom h1 em { color: var(--mauve); }
+.cover-p .bottom p { text-align: right; font-size: 6.6pt; letter-spacing: .22em; text-transform: uppercase; line-height: 1.9; }
+
+/* about */
+.about .photo { position: absolute; left: 0; top: 0; width: 154mm; height: 100mm; }
+.about .photo img { object-position: 50% 30%; }
+.about .txt { position: absolute; left: 15mm; right: 15mm; top: 110mm; }
+.about h2 { font-size: 30pt; margin: 2mm 0 5mm; }
+.about .cols { columns: 2; column-gap: 7mm; font-size: 8.2pt; line-height: 1.55; }
+.about .cols p { margin-bottom: 2.5mm; break-inside: avoid; }
+.about .facts { position: absolute; left: 15mm; right: 15mm; bottom: 17mm; display: grid; grid-template-columns: repeat(3,1fr); border-top: .25mm solid var(--lilac); padding-top: 3mm; }
+.about .facts b { display: block; font-family: var(--serif); font-weight: 300; font-size: 19pt; line-height: 1.1; }
+.about .facts span { font-size: 6.8pt; color: var(--muted); }
+
+/* services */
+.svc h2 { font-size: 30pt; margin: 2mm 0 9mm; }
+.svc ul { list-style: none; border-top: .25mm solid var(--plum); }
+.svc li { display: grid; grid-template-columns: 10mm 1fr; padding: 4.2mm 0; border-bottom: .25mm solid rgba(58,35,56,.25); }
+.svc li span { font-size: 6.8pt; letter-spacing: .12em; color: var(--mauve); padding-top: 1.6mm; }
+.svc li b { display: block; font-family: var(--serif); font-weight: 300; font-size: 17pt; line-height: 1.1; }
+.svc li p { font-size: 8.2pt; color: var(--muted); margin-top: 1mm; }
+.svc .note { margin-top: 7mm; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 12pt; color: var(--mauve); }
+
+/* process */
+.proc .texture { position: absolute; left: -25mm; top: 128mm; width: 210mm; transform: rotate(-4deg); color: var(--lilac); opacity: .08; }
+.proc .eyebrow { color: var(--lilac); }
+.proc h2 { font-size: 30pt; margin: 2mm 0 10mm; } .proc h2 em { color: var(--lilac); }
+.proc ol { list-style: none; position: relative; }
+.proc li { display: grid; grid-template-columns: 22mm 1fr; padding: 4.4mm 0; border-top: .25mm solid rgba(217,201,219,.3); }
+.proc li i { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 22pt; color: var(--lilac); line-height: 1; }
+.proc li b { display: block; font-family: var(--serif); font-weight: 300; font-size: 14pt; }
+.proc li p { font-size: 8.2pt; color: rgba(251,247,250,.78); margin-top: .6mm; }
+.proc .folio { color: var(--lilac); }
+
+/* project pages */
+.proj { padding: 0; }
+.proj .hero { position: absolute; left: 0; top: 0; width: 154mm; height: 112mm; }
+.proj .ptext { position: absolute; left: 15mm; right: 15mm; top: 120mm; display: grid; grid-template-columns: 20mm 1fr; }
+.proj .pnum { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 26pt; color: var(--mauve); line-height: 1; }
+.proj h2 { font-size: 24pt; margin: 1.5mm 0 2.5mm; }
+.proj .pdesc { font-size: 8.4pt; line-height: 1.5; max-width: 100mm; }
+.proj .thumbs { position: absolute; left: 15mm; right: 15mm; bottom: 17mm; height: 40mm; display: grid; gap: 3mm; }
+.proj .thumbs.n1 { grid-template-columns: 1fr; } .proj .thumbs.n2 { grid-template-columns: 1fr 1fr; } .proj .thumbs.n3 { grid-template-columns: 1fr 1fr 1fr; }
+.proj .thumbs div { overflow: hidden; border-radius: 1mm; }
+.proj .thumbs div:first-child { border-radius: 999px 999px 1mm 1mm; } .proj .thumbs.n1 div:first-child { border-radius: 1mm; }
+
+/* social */
+.soc h2 { font-size: 30pt; margin: 2mm 0 3mm; }
+.soc .lead { font-size: 8.4pt; max-width: 110mm; margin-bottom: 6mm; }
+.soc h3 { font-family: var(--serif); font-weight: 300; font-size: 13pt; margin: 4mm 0 2.5mm; }
+.soc h3 span { font-family: var(--sans); font-size: 6.4pt; letter-spacing: .2em; text-transform: uppercase; color: var(--mauve); margin-left: 2mm; }
+.soc .grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2.5mm; }
+.soc .grid img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 1mm; }
+
+.soc .quote { position: absolute; left: 15mm; right: 15mm; bottom: 20mm; font-family: var(--serif); font-weight: 300; font-size: 20pt; line-height: 1.1; letter-spacing: -.02em; } .soc .quote em { color: var(--mauve); }
+/* back */
+.backc { display: flex; flex-direction: column; justify-content: space-between; }
+.backc .texture { position: absolute; left: -30mm; top: 70mm; width: 230mm; transform: rotate(-4deg); color: var(--lilac); opacity: .08; }
+.backc h2 { position: relative; font-size: 44pt; margin-top: 14mm; } .backc h2 em { color: var(--lilac); }
+.backc .eyebrow { color: var(--lilac); }
+.backc .row { position: relative; display: flex; justify-content: space-between; align-items: flex-end; }
+.backc ul { list-style: none; font-family: var(--serif); font-weight: 300; font-size: 13pt; line-height: 1.6; }
+.backc .qr { width: 27mm; padding: 2.4mm; background: var(--cream); border-radius: 1.6mm; color: var(--plum); }
+.backc .sig { position: relative; display: flex; justify-content: space-between; align-items: center; border-top: .25mm solid rgba(217,201,219,.3); padding-top: 5mm; font-size: 6.8pt; color: var(--lilac); }
+.backc .sig .logo { width: 24mm; color: var(--lilac); }
+</style></head><body>
+
+<section class="page cover-p bg-lilac">
+  <span class="shape s1"></span><span class="shape s2"></span>
+  <div class="lock"><div class="logo">{{LOGO}}</div><span class="dsg">design</span></div>
+  <div class="bottom"><h1>Portfolio<br><em>2026</em></h1><p>Branding <i class="star">✦</i> Web design<br>Identità visiva<br>Progettato con amore</p></div>
+</section>
+
+<section class="page about bg-cream">
+  <div class="photo"><img class="cover" src="{{IMG}}isabel.webp" alt="Isabel"></div>
+  <div class="txt">
+    <p class="eyebrow">Chi sono</p>
+    <h2>Ciao, sono <em>Isa</em></h2>
+    <div class="cols">
+      <p>Sono Isabel, ma tutti mi chiamano Isa. Sono venezuelana, laureata in Graphic Design, e dal 2022 vivo in Italia. Progetto brand dal 2018: ho iniziato nell’editoria con PANORAMA, poi a Lima, in Perù, ho disegnato packaging e cancelleria per aziende.</p>
+      <p>Nel 2020 ho fondato isa design per dedicarmi a ciò che amo di più: identità visive e siti web per brand che vogliono farsi ricordare.</p>
+      <p>Oggi lavoro anche come grafica in una tipografia: ogni giorno vedo i progetti diventare carta, colori e materiali veri. Per questo i tuoi file nascono già pronti per la stampa.</p>
+      <p>Lavori sempre direttamente con me, dal primo schizzo all’ultimo file, in italiano o in spagnolo.</p>
+    </div>
+  </div>
+  <div class="facts"><div><b>2018</b><span>progetto brand da allora</span></div><div><b>3</b><span>continenti visitati</span></div><div><b>IT · ES</b><span>le lingue in cui lavoro</span></div></div>
+  <span class="folio l">02</span>
+</section>
+
+<section class="page svc bg-lilac r">
+  <p class="eyebrow">Servizi</p>
+  <h2>Tutto ciò che serve<br>al tuo <em>brand</em></h2>
+  <ul>
+    <li><span>01</span><div><b>Branding</b><p>Logo, palette, font e linee guida: un’identità coerente che ti somiglia.</p></div></li>
+    <li><span>02</span><div><b>Web design</b><p>Siti chiari e curati, belli da vedere e facili da usare anche da smartphone.</p></div></li>
+    <li><span>03</span><div><b>Packaging</b><p>Scatole, etichette, shopper e cartellini che raccontano il tuo prodotto.</p></div></li>
+    <li><span>04</span><div><b>Social media</b><p>Template e contenuti coerenti con la tua identità visiva.</p></div></li>
+    <li><span>05</span><div><b>Cancelleria</b><p>Biglietti da visita, carta intestata, flyer e brochure pronti per la stampa.</p></div></li>
+  </ul>
+  <p class="note">Dalla scatola all’insegna, fino alla homepage.</p>
+  <span class="folio">03</span>
+</section>
+
+<section class="page proc bg-plum l">
+  <div class="texture logo">{{LOGO}}</div>
+  <p class="eyebrow">Come lavoriamo</p>
+  <h2>Un percorso<br>fatto <em>insieme</em></h2>
+  <ol>
+    <li><i>01</i><div><b>Ascolto</b><p>Ci conosciamo: mi racconti il tuo progetto, i tuoi clienti e i tuoi obiettivi.</p></div></li>
+    <li><i>02</i><div><b>Ricerca e moodboard</b><p>Studio il tuo settore e definiamo insieme la direzione visiva.</p></div></li>
+    <li><i>03</i><div><b>Proposta</b><p>Ti presento il concept del brand e lo applico ai primi supporti.</p></div></li>
+    <li><i>04</i><div><b>Revisioni</b><p>Rifiniamo ogni dettaglio finché non lo senti davvero tuo.</p></div></li>
+    <li><i>05</i><div><b>Consegna</b><p>File finali per web e stampa, con le linee guida per usarli al meglio.</p></div></li>
+  </ol>
+  <span class="folio">04</span>
+</section>
+
+<!--PROJECTS-->
+
+<section class="page soc bg-cream r">
+  <p class="eyebrow">11 <i class="star">✦</i> Social media</p>
+  <h2>Contenuti che si <em>fanno notare</em></h2>
+  <p class="lead">Post e campagne pensati per ogni canale, coerenti con l’identità del brand.</p>
+  <h3>Bioderma · Atoderm <span>Social media</span></h3>
+  <div class="grid"><img src="{{IMG}}projects/p11-01.webp" alt=""><img src="{{IMG}}projects/p11-03.webp" alt=""><img src="{{IMG}}projects/p11-05.webp" alt=""></div>
+  <h3>Clásica Puerto Rico <span>Campagna evento</span></h3>
+  <div class="grid"><img src="{{IMG}}projects/p12-01.webp" alt=""><img src="{{IMG}}projects/p12-03.webp" alt=""><img src="{{IMG}}projects/p12-04.webp" alt=""></div>
+  <p class="quote">Ogni post è un pezzo <em>del tuo brand.</em></p>
+  <span class="folio">15</span>
+</section>
+
+<section class="page backc bg-plum">
+  <div class="texture logo">{{LOGO}}</div>
+  <div><p class="eyebrow" style="position:relative">Contatti</p><h2>Creiamo il<br>tuo <em>brand?</em></h2></div>
+  <div>
+    <div class="row"><ul><li>isaadesignn@gmail.com</li><li>Instagram @isadesignn</li><li>isasdesign.github.io/portfolio</li></ul><div class="qr">{{QR}}</div></div>
+    <div class="sig" style="margin-top:10mm"><div class="logo">{{LOGO}}</div><span>© 2026 isa design</span></div>
+  </div>
+</section>
+</body></html>

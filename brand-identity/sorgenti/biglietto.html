@@ -1,0 +1,45 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><title>isa design · Biglietto da visita</title>
+<style>{{CSS}}
+@page { size: 91mm 61mm; margin: 0; }
+.page { width: 91mm; height: 61mm; }
+/* trim 85x55, bleed 3mm, safe area 4mm inside trim */
+.front { display: grid; place-items: center; }
+.lock { position: relative; width: 50mm; margin-top: -2mm; }
+.lock .logo { color: var(--plum); }
+.lock .dsg { position: absolute; right: 1mm; bottom: -6.2mm; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 15pt; letter-spacing: -.01em; color: var(--plum); }
+.front .tag { position: absolute; left: 0; right: 0; bottom: 8.5mm; text-align: center; font-size: 5.2pt; letter-spacing: .3em; }
+.front .tag i { margin: 0 1.4mm; }
+.front .shape { position: absolute; background: var(--lilac-soft); opacity: .55; }
+.front .s1 { width: 30mm; height: 30mm; right: -9mm; top: -12mm; border-radius: 50%; }
+.front .s2 { width: 13mm; height: 22mm; left: 9mm; bottom: -12mm; border-radius: 999px 999px 0 0; }
+
+.back { padding: 10mm 10mm 0 10mm; }
+.back .texture { position: absolute; left: -12mm; top: 13mm; width: 120mm; transform: rotate(-4deg); color: var(--lilac); opacity: .09; }
+.back .name { position: relative; font-family: var(--serif); font-weight: 300; font-size: 17pt; line-height: 1; letter-spacing: -.02em; }
+.back .name em { color: var(--lilac); }
+.back .role { position: relative; margin-top: 2mm; color: var(--lilac); font-size: 5.4pt; }
+.back ul { position: absolute; left: 10mm; bottom: 10mm; list-style: none; font-size: 6.6pt; line-height: 1.7; }
+.back ul li { display: flex; align-items: center; } .back ul .ic { display: inline-block; width: 2.4mm; height: 2.4mm; margin-right: 1.8mm; color: var(--lilac); } .ic svg { width: 100%; height: 100%; display: block; }
+.back .qrbox { position: absolute; right: 10mm; bottom: 10mm; width: 17mm; padding: 1.6mm; background: var(--cream); border-radius: 1.2mm; color: var(--plum); }
+.back .qrcap { position: absolute; right: 10mm; bottom: 28.4mm; width: 17mm; text-align: center; font-size: 4.6pt; letter-spacing: .2em; text-transform: uppercase; color: var(--lilac); }
+.back .heart { position: absolute; right: 10.2mm; top: 9.5mm; width: 4mm; color: var(--lilac); }
+</style></head><body>
+<section class="page front bg-lilac">
+  <span class="shape s1"></span><span class="shape s2"></span>
+  <div class="lock"><div class="logo">{{LOGO}}</div><span class="dsg">design</span></div>
+  <p class="tag eyebrow" style="color:var(--plum)">Branding<i class="star">✦</i>Web<i class="star">✦</i>Identità visiva</p>
+</section>
+<section class="page back bg-plum">
+  <div class="texture logo">{{LOGO}}</div>
+  <span class="heart">{{HEART}}</span>
+  <p class="name">Isabel <em>·</em> <em>Isa</em></p>
+  <p class="role eyebrow">Brand &amp; web designer</p>
+  <ul>
+    <li><span class="ic">{{I_MAIL}}</span>isaadesignn@gmail.com</li>
+    <li><span class="ic">{{I_IG}}</span>@isadesignn</li>
+    <li><span class="ic">{{I_WEB}}</span>isasdesign.github.io/portfolio</li>
+  </ul>
+  <p class="qrcap">Portfolio</p>
+  <div class="qrbox qr">{{QR}}</div>
+</section>
+</body></html>
