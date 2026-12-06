@@ -1,0 +1,32 @@
+@font-face { font-family: "Fraunces"; src: url("file:///root/work/fonts/Fraunces.ttf"); font-weight: 100 900; font-style: normal; }
+@font-face { font-family: "Fraunces"; src: url("file:///root/work/fonts/Fraunces-Italic.ttf"); font-weight: 100 900; font-style: italic; }
+@font-face { font-family: "DM Sans"; src: url("file:///root/work/fonts/DMSans.ttf"); font-weight: 100 1000; font-style: normal; }
+@font-face { font-family: "DM Sans"; src: url("file:///root/work/fonts/DMSans-Italic.ttf"); font-weight: 100 1000; font-style: italic; }
+
+:root {
+  --lilac: #D9C9DB; --lilac-soft: #EFE4F0; --cream: #FBF7FA;
+  --plum: #3A2338; --plum-deep: #2B1829; --mauve: #8B5E87; --muted: #6B5168;
+  --serif: "Fraunces", Georgia, serif; --sans: "DM Sans", sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: var(--sans); color: var(--plum); font-size: 9pt; line-height: 1.5; }
+img { display: block; }
+.page { position: relative; overflow: hidden; page-break-after: always; break-after: page; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.logo svg { display: block; width: 100%; height: auto; }
+.qr svg { display: block; width: 100%; height: auto; }
+.heart svg { display: block; width: 100%; height: auto; }
+.serif { font-family: var(--serif); font-weight: 300; letter-spacing: -.02em; }
+em, .it { font-family: var(--serif); font-style: italic; font-weight: 300; }
+.eyebrow { font-family: var(--sans); text-transform: uppercase; letter-spacing: .22em; font-size: 6.5pt; color: var(--mauve); font-weight: 500; }
+.star { font-style: normal; color: var(--mauve); }
+.bg-lilac { background: var(--lilac); } .bg-plum { background: var(--plum); color: var(--cream); }
+.bg-cream { background: var(--cream); } .bg-soft { background: var(--lilac-soft); } .bg-mauve { background: var(--mauve); color: var(--cream); }
+.cover { object-fit: cover; width: 100%; height: 100%; }
+/* shapes from the site footer */
+.arch { border-radius: 999px 999px 0 0; }
+.pill-down { border-radius: 0 0 999px 999px; }
+.circle { border-radius: 50%; }
+.chips { display: flex; flex-wrap: wrap; gap: 2mm; list-style: none; }
+.chips li { border: .3mm solid currentColor; border-radius: 99px; padding: 1mm 3mm; }

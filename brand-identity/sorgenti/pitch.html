@@ -1,0 +1,240 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><title>isa design · Presentazione per clienti</title>
+<style>{{CSS}}
+@page { size: 1920px 1080px; margin: 0; }
+body { font-size: 26px; }
+.page { width: 1920px; height: 1080px; padding: 110px 130px; }
+.eyebrow { font-size: 18px; }
+h2 { font-family: var(--serif); font-weight: 300; font-size: 88px; line-height: 1.02; letter-spacing: -.025em; }
+h2 em { color: var(--mauve); }
+.bg-plum h2 em, .bg-plum .eyebrow { color: var(--lilac); }
+.foot { position: absolute; left: 130px; right: 130px; bottom: 56px; display: flex; justify-content: space-between; align-items: center; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: var(--mauve); }
+.foot .logo { width: 84px; color: var(--mauve); }
+.bg-plum .foot, .bg-plum .foot .logo { color: var(--lilac); }
+.texture { position: absolute; color: var(--lilac); opacity: .08; transform: rotate(-4deg); }
+.ph { background: rgba(139,94,135,.14); border-bottom: 2px dashed var(--mauve); padding: 0 10px; }
+
+/* 1 cover */
+.s-cover .shape { position: absolute; background: var(--lilac-soft); opacity: .6; }
+.s-cover .s1 { width: 760px; height: 760px; right: -160px; top: -260px; border-radius: 50%; }
+.s-cover .s2 { width: 300px; height: 520px; right: 560px; bottom: -260px; border-radius: 999px 999px 0 0; }
+.s-cover .lock { position: relative; width: 820px; margin-top: 150px; color: var(--plum); }
+.s-cover .lock .dsg { position: absolute; right: 10px; bottom: -110px; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 120px; letter-spacing: -.02em; }
+.s-cover .meta { position: absolute; right: 130px; bottom: 120px; text-align: right; }
+.s-cover .meta p { font-family: var(--serif); font-weight: 300; font-size: 44px; line-height: 1.15; }
+.s-cover .meta p em { color: var(--mauve); }
+.s-cover .meta .eyebrow { margin-bottom: 14px; }
+
+/* 2 about */
+.s-about { display: grid; grid-template-columns: 700px 1fr; gap: 110px; align-items: center; }
+.s-about .ph-img { position: absolute; left: 0; top: 0; width: 820px; height: 1080px; }
+.s-about .ph-img img { object-position: 50% 30%; }
+.s-about .txt { grid-column: 2; }
+.s-about p.body { font-size: 27px; line-height: 1.5; margin-top: 34px; max-width: 860px; }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 60px; border-top: 2px solid var(--lilac); padding-top: 28px; }
+.facts b { display: block; font-family: var(--serif); font-weight: 300; font-size: 60px; line-height: 1.1; }
+.facts span { font-size: 20px; color: var(--muted); }
+
+/* 3 why */
+.why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; margin-top: 90px; }
+.why div { border-top: 2px solid var(--plum); padding-top: 30px; }
+.why i { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 64px; color: var(--mauve); line-height: 1; }
+.why b { display: block; font-family: var(--serif); font-weight: 300; font-size: 40px; margin: 22px 0 12px; }
+.why p { font-size: 24px; color: var(--muted); line-height: 1.5; }
+
+/* 4 services */
+.s-svc { display: grid; grid-template-columns: 620px 1fr; gap: 100px; }
+.svc { list-style: none; border-top: 2px solid rgba(217,201,219,.35); }
+.svc li { display: grid; grid-template-columns: 70px 330px 1fr; align-items: baseline; padding: 30px 0; border-bottom: 2px solid rgba(217,201,219,.35); }
+.svc .n { font-size: 18px; color: var(--lilac); letter-spacing: .12em; }
+.svc .t { font-family: var(--serif); font-weight: 300; font-size: 44px; }
+.svc .d { font-size: 22px; color: rgba(251,247,250,.78); line-height: 1.45; }
+
+/* 5 process */
+.steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px; margin-top: 100px; }
+.steps div { position: relative; padding-top: 120px; }
+.steps div::before { content: ""; position: absolute; left: 0; top: 0; width: 92px; height: 92px; border-radius: 50%; background: var(--lilac); }
+.steps div:nth-child(2)::before { border-radius: 999px 999px 0 0; }
+.steps div:nth-child(4)::before { border-radius: 0 0 999px 999px; }
+.steps span { position: absolute; left: 0; top: 0; width: 92px; height: 92px; display: grid; place-items: center; font-family: var(--serif); font-style: italic; font-size: 34px; color: var(--plum); }
+.steps b { display: block; font-family: var(--serif); font-weight: 300; font-size: 38px; margin-bottom: 12px; }
+.steps p { font-size: 22px; color: var(--muted); line-height: 1.5; }
+
+/* 6 work grid */
+.s-work { padding: 0; display: grid; grid-template-columns: 640px 1fr; }
+.s-work .txt { padding: 110px 80px 110px 130px; }
+.s-work .txt p { margin-top: 34px; font-size: 26px; line-height: 1.5; color: var(--muted); }
+.wgrid { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 14px; padding: 14px 14px 14px 0; }
+.wgrid figure { position: relative; overflow: hidden; border-radius: 4px; }
+.wgrid figcaption { position: absolute; left: 18px; bottom: 16px; background: var(--cream); color: var(--plum); font-size: 17px; letter-spacing: .14em; text-transform: uppercase; padding: 8px 14px; border-radius: 99px; }
+
+/* 7-8 case */
+.s-case { padding: 0; display: grid; grid-template-columns: 1fr 760px; }
+.s-case .big { overflow: hidden; }
+.s-case .txt { padding: 110px 130px 110px 90px; position: relative; }
+.s-case .txt p.body { margin-top: 30px; font-size: 25px; line-height: 1.5; }
+.s-case h2 { font-size: 80px; margin-top: 14px; }
+.s-case ul { list-style: none; margin-top: 36px; border-top: 2px solid rgba(58,35,56,.2); }
+.s-case li { padding: 16px 0; border-bottom: 2px solid rgba(58,35,56,.2); font-size: 23px; display: flex; gap: 18px; }
+.s-case li i { color: var(--mauve); font-style: normal; }
+.s-case .minis { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 40px; height: 190px; }
+.s-case .minis div { overflow: hidden; border-radius: 4px; }
+.s-case .foot { left: auto; right: 130px; width: 540px; }
+
+/* 9 packages */
+.pk { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; margin-top: 70px; }
+.pk > div { background: var(--cream); border-radius: 6px; padding: 46px 44px; position: relative; }
+.pk > div.hl { background: var(--plum); color: var(--cream); }
+.pk .tag { position: absolute; top: -18px; right: 40px; background: var(--mauve); color: var(--cream); font-size: 15px; letter-spacing: .18em; text-transform: uppercase; padding: 8px 16px; border-radius: 99px; }
+.pk h3 { font-family: var(--serif); font-weight: 300; font-size: 50px; line-height: 1; }
+.pk h3 em { color: var(--mauve); } .pk .hl h3 em { color: var(--lilac); }
+.pk .sub { font-size: 21px; color: var(--muted); margin: 12px 0 24px; } .pk .hl .sub { color: var(--lilac); }
+.pk ul { list-style: none; font-size: 22px; line-height: 1.35; }
+.pk li { padding: 11px 0; border-top: 1.5px solid rgba(58,35,56,.14); display: flex; gap: 14px; }
+.pk .hl li { border-color: rgba(217,201,219,.25); }
+.pk li::before { content: "✦"; color: var(--mauve); font-size: 15px; padding-top: 5px; } .pk .hl li::before { color: var(--lilac); }
+.pk .price { margin-top: 26px; font-family: var(--serif); font-size: 30px; font-weight: 300; }
+
+/* 10 why me */
+.s-me { display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: start; }
+.reasons { list-style: none; }
+.reasons li { display: grid; grid-template-columns: 90px 1fr; padding: 28px 0; border-top: 2px solid rgba(58,35,56,.18); }
+.reasons li:last-child { border-bottom: 2px solid rgba(58,35,56,.18); }
+.reasons i { font-family: var(--serif); font-style: italic; font-size: 40px; color: var(--mauve); font-weight: 300; }
+.reasons b { display: block; font-family: var(--serif); font-weight: 300; font-size: 36px; }
+.reasons p { font-size: 22px; color: var(--muted); margin-top: 6px; line-height: 1.45; }
+
+/* 11 contact */
+.s-end h2 { font-size: 170px; line-height: .98; margin-top: 30px; position: relative; }
+.s-end .row { position: absolute; left: 130px; right: 130px; bottom: 150px; display: flex; justify-content: space-between; align-items: flex-end; }
+.s-end .next { font-size: 26px; max-width: 760px; line-height: 1.5; color: rgba(251,247,250,.85); }
+.s-end ul { list-style: none; margin-top: 30px; font-family: var(--serif); font-weight: 300; font-size: 38px; line-height: 1.5; }
+.s-end .qr { width: 230px; padding: 20px; background: var(--cream); border-radius: 10px; color: var(--plum); }
+</style></head><body>
+
+<section class="page s-cover bg-lilac">
+  <span class="shape s1"></span><span class="shape s2"></span>
+  <div class="lock"><div class="logo">{{LOGO}}</div><span class="dsg">design</span></div>
+  <div class="meta"><p class="eyebrow">Proposta di branding</p><p>Preparata per<br><em><span class="ph">Nome del cliente</span></em></p></div>
+  <div class="foot"><span>Branding ✦ Web ✦ Identità visiva</span><span>2026</span></div>
+</section>
+
+<section class="page s-about bg-cream">
+  <div class="ph-img"><img class="cover" src="{{IMG}}isabel.webp" alt="Isabel"></div>
+  <div class="txt">
+    <p class="eyebrow">Piacere</p>
+    <h2>Ciao, sono <em>Isa</em></h2>
+    <p class="body">Brand e web designer venezuelana, in Italia dal 2022. Nel 2020 ho fondato isa design per creare identità visive e siti web per brand che vogliono farsi ricordare. Lavoro anche in una tipografia: so come un progetto diventa carta, colore e materiale vero.</p>
+    <div class="facts"><div><b>2018</b><span>progetto brand da allora</span></div><div><b>3</b><span>continenti, tanta ispirazione</span></div><div><b>IT · ES</b><span>le lingue in cui lavoro</span></div></div>
+  </div>
+</section>
+
+<section class="page bg-lilac">
+  <p class="eyebrow">Perché un brand</p>
+  <h2>Un brand coerente ti fa<br><em>riconoscere, ricordare e scegliere</em></h2>
+  <div class="why">
+    <div><i>01</i><b>Riconoscibile</b><p>Logo, colori e font lavorano insieme: ovunque ti vedano, capiscono subito che sei tu.</p></div>
+    <div><i>02</i><b>Memorabile</b><p>Un’identità con carattere racconta chi sei e resta in mente più a lungo.</p></div>
+    <div><i>03</i><b>Professionale</b><p>Dal biglietto da visita al sito, ogni dettaglio comunica cura e fiducia.</p></div>
+  </div>
+  <div class="foot"><span>isa design</span><div class="logo">{{LOGO}}</div></div>
+</section>
+
+<section class="page s-svc bg-plum">
+  <div class="texture logo" style="left:-120px; top:560px; width:1500px;">{{LOGO}}</div>
+  <div style="position:relative"><p class="eyebrow">Cosa faccio</p><h2>Tutto ciò che serve al tuo <em>brand</em></h2></div>
+  <ul class="svc" style="position:relative">
+    <li><span class="n">01</span><span class="t">Branding</span><span class="d">Logo, palette, font e linee guida.</span></li>
+    <li><span class="n">02</span><span class="t">Web design</span><span class="d">Siti chiari, curati e pensati per lo smartphone.</span></li>
+    <li><span class="n">03</span><span class="t">Packaging</span><span class="d">Scatole, etichette, shopper e cartellini.</span></li>
+    <li><span class="n">04</span><span class="t">Social media</span><span class="d">Template e contenuti coerenti con il brand.</span></li>
+    <li><span class="n">05</span><span class="t">Cancelleria</span><span class="d">Biglietti, carta intestata, flyer, brochure.</span></li>
+  </ul>
+  <div class="foot"><span>isa design</span><div class="logo">{{LOGO}}</div></div>
+</section>
+
+<section class="page bg-cream">
+  <p class="eyebrow">Come lavoriamo</p>
+  <h2>Un percorso fatto <em>insieme</em></h2>
+  <div class="steps">
+    <div><span>1</span><b>Ascolto</b><p>Ci conosciamo: mi racconti progetto, clienti e obiettivi.</p></div>
+    <div><span>2</span><b>Ricerca</b><p>Studio il settore e creiamo la moodboard.</p></div>
+    <div><span>3</span><b>Proposta</b><p>Ti presento il concept e le prime applicazioni.</p></div>
+    <div><span>4</span><b>Revisioni</b><p>Rifiniamo ogni dettaglio finché lo senti tuo.</p></div>
+    <div><span>5</span><b>Consegna</b><p>File finali per web e stampa, con le linee guida.</p></div>
+  </div>
+  <div class="foot"><span>isa design</span><div class="logo">{{LOGO}}</div></div>
+</section>
+
+<section class="page s-work bg-lilac">
+  <div class="txt"><p class="eyebrow">Lavori selezionati</p><h2>Brand con <em>anima</em></h2><p>Una selezione di progetti di branding, packaging, web e social per attività di settori diversi.</p></div>
+  <div class="wgrid">
+    <figure><img class="cover" src="{{IMG}}projects/p02-05.webp" alt=""><figcaption>Chachi</figcaption></figure>
+    <figure><img class="cover" src="{{IMG}}projects/p03-02.webp" alt=""><figcaption>Meraki</figcaption></figure>
+    <figure><img class="cover" src="{{IMG}}projects/p04-03.webp" alt=""><figcaption>Luna Caribeña</figcaption></figure>
+    <figure><img class="cover" src="{{IMG}}projects/p06-01.webp" alt=""><figcaption>Glow Store</figcaption></figure>
+    <figure><img class="cover" src="{{IMG}}projects/p07-01.webp" alt=""><figcaption>Valerita’s Cakes</figcaption></figure>
+    <figure><img class="cover" src="{{IMG}}projects/p01-01.webp" alt=""><figcaption>Mossea</figcaption></figure>
+  </div>
+</section>
+
+<section class="page s-case bg-cream">
+  <div class="big"><img class="cover" src="{{IMG}}projects/p02-02.webp" alt=""></div>
+  <div class="txt">
+    <p class="eyebrow">Caso studio · Branding</p>
+    <h2>Chachi</h2>
+    <p class="body">Una boutique per bambini che voleva un’identità tenera ma piena di energia. Abbiamo creato un logo giocoso e una palette pastello che vive su ogni supporto.</p>
+    <ul><li><i>✦</i>Logo e palette</li><li><i>✦</i>Shopper e cartellini</li><li><i>✦</i>Insegna del negozio</li></ul>
+    <div class="minis"><div><img class="cover" src="{{IMG}}projects/p02-05.webp" alt=""></div><div><img class="cover" src="{{IMG}}projects/p02-04.webp" alt=""></div></div>
+  </div>
+</section>
+
+<section class="page s-case bg-cream">
+  <div class="big"><img class="cover" src="{{IMG}}projects/p01-01.webp" alt=""></div>
+  <div class="txt">
+    <p class="eyebrow">Caso studio · Web design</p>
+    <h2>Mossea</h2>
+    <p class="body">Un sito per un brand di cosmetica, caldo e fotografico, che mette al centro i prodotti e la pelle. Pensato per funzionare bene su tablet e smartphone.</p>
+    <ul><li><i>✦</i>Homepage e pagine prodotto</li><li><i>✦</i>Versione mobile e tablet</li><li><i>✦</i>Coerenza con l’identità del brand</li></ul>
+    <div class="minis" style="grid-template-columns:1fr"><div><img class="cover" src="{{IMG}}projects/p01-02.webp" alt="" style="object-position:50% 40%"></div></div>
+  </div>
+</section>
+
+<section class="page bg-lilac">
+  <p class="eyebrow">Pacchetti</p>
+  <h2>Scegli il punto di <em>partenza</em></h2>
+  <div class="pk">
+    <div><h3>Essenziale</h3><p class="sub">Per chi parte da zero</p>
+      <ul><li>Logo e sue varianti</li><li>Palette colori e font</li><li>Mini guida di utilizzo</li><li>Biglietto da visita pronto per la stampa</li></ul>
+      <p class="price">Su preventivo</p></div>
+    <div class="hl"><span class="tag">Il più scelto</span><h3>Brand <em>completo</em></h3><p class="sub">Per farsi riconoscere ovunque</p>
+      <ul><li>Tutto l’Essenziale</li><li>Brand guidelines complete</li><li>Cancelleria: carta intestata, flyer</li><li>Kit di template per i social</li></ul>
+      <p class="price">Su preventivo</p></div>
+    <div><h3>Brand <em>+ Web</em></h3><p class="sub">Per essere online da subito</p>
+      <ul><li>Tutto il Brand completo</li><li>Sito one page responsive</li><li>Testi e immagini impaginati</li><li>Supporto alla pubblicazione</li></ul>
+      <p class="price">Su preventivo</p></div>
+  </div>
+  <p style="margin-top:44px;font-family:var(--serif);font-style:italic;font-weight:300;font-size:30px;color:var(--mauve)">Ogni progetto è su misura: i pacchetti sono un punto di partenza da adattare a te.</p>
+</section>
+
+<section class="page s-me bg-cream">
+  <div><p class="eyebrow">Perché sceglierci</p><h2>Perché lavorare <em>con me</em></h2></div>
+  <ul class="reasons">
+    <li><i>01</i><div><b>File pronti per la stampa</b><p>Lavoro anche in tipografia: abbondanze, colori e carte sono già pensati.</p></div></li>
+    <li><i>02</i><div><b>Sempre direttamente con me</b><p>Dal primo schizzo all’ultimo file, nessun passaggio di mano.</p></div></li>
+    <li><i>03</i><div><b>Italiano ed español</b><p>Comunichiamo nella lingua in cui ti senti più a tuo agio.</p></div></li>
+    <li><i>04</i><div><b>Visione internazionale</b><p>Esperienza tra Venezuela, Perù e Italia, dall’editoria al packaging.</p></div></li>
+  </ul>
+  <div class="foot"><span>isa design</span><div class="logo">{{LOGO}}</div></div>
+</section>
+
+<section class="page s-end bg-plum">
+  <div class="texture logo" style="left:-160px; top:420px; width:2200px;">{{LOGO}}</div>
+  <p class="eyebrow" style="position:relative">Prossimi passi</p>
+  <h2>Creiamo il<br>tuo <em>brand?</em></h2>
+  <div class="row">
+    <div><p class="next">Scrivimi per una chiacchierata: parliamo del tuo progetto e ti preparo un preventivo su misura.</p>
+      <ul><li>isaadesignn@gmail.com</li><li>Instagram @isadesignn</li></ul></div>
+    <div class="qr">{{QR}}</div>
+  </div>
+</section>
+</body></html>
