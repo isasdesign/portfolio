@@ -1,0 +1,338 @@
+# Riposizionamento isa design: dal design alla stampa, con l'AI
+
+**Per:** isa design (Isabel) · **Data:** 8 dicembre 2026
+**Stato:** analisi e **preview**. Nessun materiale esistente è stato modificato: le modifiche della sezione 9 si applicano solo dopo il tuo via.
+
+---
+
+## 0. In sintesi
+
+1. **Il nuovo posizionamento:** isa design è lo studio che porta un brand **dall'idea alla carta stampata (e online)**, tutto chiavi in mano, con un'unica referente. L'AI automatizza le fasi ripetitive del design, il mestiere di stampa garantisce che il risultato funzioni davvero.
+2. **Il vantaggio raro:** quasi nessuno in Italia unisce tre cose: design di brand, automazione con l'AI e controllo diretto della produzione in tipografia. Le agenzie hanno il design ma non la stampa; le tipografie hanno la stampa ma non il design strategico; i freelance "AI" non sanno preparare un esecutivo CMYK.
+3. **Il servizio nuovo:** *isa catalog*, cataloghi, listini e schede prodotto generati da Excel o gestionale e aggiornati in minuti. È ispirato a EasyCatalog (plugin InDesign distribuito in Italia da Lithos) ma costruito con strumenti tuoi: InDesign Data Merge, script, Python e Claude.
+4. **Prezzo premium:** si vende il risultato finito (stampato e consegnato), a pacchetto, mai a ore e mai "costo meno perché uso l'AI".
+5. **Claim consigliato:** *"Dall'idea alla carta. Tutto in un solo posto."* (alternative nella sezione 3).
+6. **Prima di partire:** aprire la Partita IVA con un commercialista e decidere come fatturare la stampa (sezione 8): è il punto che cambia di più sui conti.
+
+---
+
+## 1. Il nuovo posizionamento
+
+### Da / a
+
+| Oggi | Domani |
+|---|---|
+| "Branding, web & identità visiva" | "Design, automazione e stampa: il tuo brand dall'idea alla carta" |
+| Studio di design che sa anche di stampa | Studio **chiavi in mano**: progetto, produco e consegno |
+| "Lavoro anche come grafica in una tipografia" | "Collaboro con una tipografia partner: seguo ogni stampa di persona" |
+| L'AI non è citata | L'AI è il **metodo** (veloce, preciso, senza errori di copia), non lo slogan |
+| Servizi elencati (branding, web, packaging, social, cancelleria) | Pacchetti chiari con prezzo "a partire da" + servizio cataloghi automatizzati |
+
+### Frase di posizionamento (uso interno)
+
+> Per aziende e professionisti in tutta Italia che vogliono un'immagine curata **senza coordinare grafico, copywriter e tipografia**, isa design è lo studio che progetta, automatizza e stampa tutto in un unico flusso. A differenza di agenzie e tipografie, segue il progetto dalla prima idea fino allo stampato consegnato, usando l'AI per ridurre tempi ed errori e il mestiere di tipografia per garantire la qualità finale.
+
+### I 4 pilastri (da ripetere ovunque)
+
+1. **Un'unica referente.** Dal brief alla consegna parli sempre con Isa. Niente passaggi di mano, niente "è colpa della tipografia".
+2. **Design con l'AI, idee umane.** L'AI fa ricerca, bozze, varianti, testi, impaginazioni ripetitive e controlli. Il marchio e le scelte creative restano disegnati a mano.
+3. **Pronto per la stampa, davvero.** Esecutivi CMYK, abbondanze, carte, nobilitazioni e prove colore seguiti in tipografia. Nessuna sorpresa tra schermo e carta.
+4. **Chiavi in mano.** Un preventivo, un calendario, un risultato consegnato: file, stampati, sito.
+
+---
+
+## 2. Perché funziona (mercato e concorrenza)
+
+Riprende e aggiorna `research/competitor-designer-ai-2026.md`.
+
+| Concorrente | Cosa offre | Cosa gli manca | Come ti differenzi |
+|---|---|---|---|
+| Agenzie di comunicazione | Strategia, design, campagne | Stampa esternalizzata, costi e passaggi in più | Una sola filiera, tempi più corti |
+| Tipografie con "ufficio grafico" | Stampa, grafica base inclusa | Brand strategico, cura creativa, web | Design di livello + stessa praticità |
+| Tipografie online (stampa web) | Prezzo basso, volumi | Zero consulenza, il file lo devi fare tu | Ti consegno il risultato, non un modulo d'upload |
+| Freelance "AI branding" da marketplace | Prezzo basso, velocità | Qualità generica, nessuna competenza di stampa | Mestiere + controllo produzione |
+| Distributori di automazione (es. Lithos/EasyCatalog) | Software e consulenza per grandi aziende | Pensati per team marketing interni e grandi cataloghi | Servizio "fatto per te" anche per PMI con 50-2.000 prodotti |
+
+**Il buco di mercato:** PMI e professionisti che hanno bisogno di **molti stampati coerenti** (cataloghi, listini, menu, etichette, packaging, materiale per fiere) ma non hanno un ufficio marketing. Oggi coordinano da soli 2-3 fornitori. Tu li sostituisci tutti.
+
+---
+
+## 3. Claim
+
+### Consigliato
+
+> **Dall'idea alla carta. Tutto in un solo posto.**
+
+Semplice, concreto, dice subito "design + stampa + chiavi in mano". Funziona su sito, biglietto, flyer e firma email.
+
+### Alternative
+
+**Focus "chiavi in mano"**
+1. *Progetto, stampo, consegno.*
+2. *Il tuo brand, dal primo schizzo all'ultima copia stampata.*
+3. *Un'unica referente, dall'idea allo stampato.*
+
+**Focus "AI + mestiere"**
+4. *Design veloce come l'AI, preciso come la tipografia.*
+5. *L'AI accelera. Il mestiere rifinisce.*
+6. *Idee umane, processi intelligenti, stampa perfetta.*
+
+**Focus premium / emozionale (in linea con "Progettato con amore")**
+7. *Progettato con amore, stampato con cura.*
+8. *Design che si tocca.*
+9. *Dal pixel alla carta, senza perdere l'anima.*
+
+**Per il servizio cataloghi**
+10. *Il tuo catalogo si aggiorna da solo.*
+11. *Cambi il prezzo in Excel, il catalogo è già pronto.*
+
+**Suggerimento di coppia:** claim principale **"Dall'idea alla carta. Tutto in un solo posto."** + firma esistente **"Progettato con amore"** come tono di voce. Mantiene il calore del brand attuale e aggiunge la promessa concreta.
+
+---
+
+## 4. Servizi e offerta premium chiavi in mano
+
+Prezzi **indicativi** per il mercato italiano, fascia premium, **stampa inclusa nelle quantità indicate** (da tarare sui listini reali della tipografia partner). Sempre "a partire da", mai a ore.
+
+| Pacchetto | Cosa include | Prezzo indicativo |
+|---|---|---|
+| **Start chiavi in mano** | Logo + varianti, palette, font, mini guida, biglietti da visita (500 pz) stampati e consegnati | da 1.500 € |
+| **Brand completo** | Strategia con brief guidato, identità completa, brand guidelines, kit stampa (biglietti, carta intestata, flyer, brochure) stampato, kit social | da 4.500 € |
+| **Brand + Sito** | Brand completo + sito one page costruito con Claude Code, online e con dominio | da 6.500 € |
+| **Packaging & etichette** | Design di linea (1-5 referenze), esecutivi, prova colore, prima tiratura | da 2.500 € + stampa a preventivo |
+| **isa catalog** (sezione 5) | Catalogo/listino automatizzato da Excel o gestionale, stampato e in PDF digitale | setup da 1.800 € + aggiornamenti |
+| **Eventi e fiere** | Roll-up, pannelli, brochure, inviti, badge, grande formato coordinati | da 1.200 € |
+| **Retainer "Brand sempre pronto"** | Social mensili, adattamenti, ristampe gestite, piccoli aggiornamenti | da 500 €/mese |
+| **Express** | Qualsiasi pacchetto in tempi dimezzati | +30-50% |
+
+**Cosa rende premium l'offerta (da scrivere nei preventivi):**
+- un solo preventivo con design + stampa + consegna;
+- prova colore o campione prima della tiratura;
+- consulenza su carte e nobilitazioni (rilievo, oro a caldo, soft touch, fustelle);
+- archivio file sempre disponibile e ristampe con un messaggio;
+- calendario con date garantite.
+
+**Formati gestibili (tutti):** cancelleria, biglietti, flyer, brochure, cataloghi, listini, menu, riviste ed editoria, etichette, packaging e scatole, shopper, adesivi, grande formato (roll-up, banner, vetrofanie, insegne), inviti e partecipazioni, gadget.
+
+---
+
+## 5. Il servizio nuovo: *isa catalog* (cataloghi e listini automatizzati)
+
+### Lo spunto: cosa fa EasyCatalog
+EasyCatalog è un plugin per Adobe InDesign, distribuito in Italia da Lithos, che collega i dati di prodotto (Excel, CSV, XML, database, PIM, ERP) alle pagine InDesign. Impagina testi, immagini, tabelle e varianti secondo regole grafiche, segnala cosa è cambiato (prezzi, codici, foto) e aggiorna centinaia di pagine mantenendo il layout. Si rivolge soprattutto ai team marketing di aziende manifatturiere con cataloghi grandi e multilingua; i prezzi sono su preventivo.
+
+### La tua versione: stesso risultato, servizio "fatto per te"
+Tu non vendi un software: vendi **il catalogo finito e sempre aggiornabile**, alle aziende che non hanno un team interno.
+
+**Nomi possibili:** *isa catalog* · *Catalogo Smart* · *Listino Vivo* · *Catalogo Automatico*.
+
+### Come funziona (per il cliente, in 5 passi)
+1. **Mi mandi i dati** come li hai: Excel, export dal gestionale, foto in una cartella.
+2. **Pulisco e organizzo i dati** (con l'aiuto dell'AI): codici, varianti, descrizioni, prezzi, immagini abbinate.
+3. **Disegno il template** del catalogo sul tuo brand: copertina, sezioni, schede prodotto, tabelle prezzi.
+4. **Il catalogo si genera in automatico** dai dati: PDF digitale + file pronto per la stampa.
+5. **Quando cambia qualcosa**, aggiorni l'Excel e io rigenero il catalogo in poche ore, non in settimane.
+
+### Come funziona (per te, gli strumenti)
+| Fase | Strumento | Cosa fa |
+|---|---|---|
+| Pulizia dati | Claude / ChatGPT, Excel, Python | Uniforma descrizioni, trova duplicati, crea testi brevi e lunghi, traduce (IT/EN/ES) |
+| Immagini | Photoshop (azioni batch, Generative Fill/Expand, scontorno AI) | Scontorni, sfondi uniformi, formati identici per tutte le foto |
+| Impaginazione | InDesign **Data Merge** + stili di paragrafo/oggetto, **script** (JavaScript/ExtendScript) scritti con l'aiuto di Claude | Genera schede e pagine dai dati, applica stili automaticamente |
+| Alternative | Generazione HTML/CSS → PDF (come fatto per la brochure isa design), Python | Per listini molto tabellari o aggiornamenti frequenti |
+| Controllo | Script di verifica + preflight InDesign | Prezzi mancanti, immagini a bassa risoluzione, testi fuori box |
+| Stampa | Tipografia partner | Prova, tiratura, rilegatura, consegna |
+| Digitale | PDF sfogliabile, link QR, eventuale versione web | Catalogo da inviare e da mettere sul sito |
+
+Se un cliente cresce molto (migliaia di codici, più lingue, collegamento diretto al gestionale), si può valutare in seguito una licenza EasyCatalog o strumenti simili: il servizio resta tuo, cambia solo il motore.
+
+### Clienti ideali
+Produttori e artigiani con listino (arredo, alimentare, vino, cosmetica, ferramenta, abbigliamento), distributori e grossisti, ristoranti e catene (menu multipli), agenzie immobiliari (schede immobili), concessionari, e-commerce che vogliono anche un catalogo cartaceo, aziende che vanno in fiera.
+
+### Prezzo indicativo
+| Voce | Prezzo |
+|---|---|
+| Setup (analisi dati + template + prima generazione, fino a ~200 prodotti) | da 1.800 € |
+| Prodotti oltre i 200 / versioni linguistiche aggiuntive | a preventivo |
+| Aggiornamento (nuovi prezzi o prodotti, rigenerazione, controllo) | da 250 € a uscita |
+| Abbonamento annuale (fino a 4 aggiornamenti + 1 ristampa gestita) | da 1.500 €/anno |
+| Stampa | secondo tiratura, nello stesso preventivo |
+
+**Argomento di vendita:** il primo catalogo costa come uno tradizionale, **ogni aggiornamento costa una frazione** e arriva in giorni, senza errori di copia sui prezzi.
+
+### Prima di lanciarlo
+Costruisci **un caso dimostrativo**: un finto catalogo (o uno reale di un cliente amico) di 30-50 prodotti con Excel di esempio, prima/dopo un cambio di prezzi. Diventa la scheda progetto sul sito e il video da mostrare ai clienti.
+
+---
+
+## 6. L'AI in ogni fase del design
+
+Come raccontarlo al cliente: **cosa ci guadagna lui**, non quale strumento usi.
+
+| Fase | Cosa automatizza l'AI | Strumenti | Beneficio per il cliente |
+|---|---|---|---|
+| Brief e ricerca | Questionario guidato, analisi concorrenti, sintesi del brief | Claude, ChatGPT | Brief chiaro in 1 incontro |
+| Concept e moodboard | Decine di direzioni visive, poi selezione a mano | Firefly Boards, Midjourney | Più idee, scelta più consapevole |
+| Naming e testi | Proposte di nome, slogan, testi brochure e sito, traduzioni | Claude | Testi pronti, anche in 3 lingue |
+| Disegno del marchio | **Niente AI**: disegno a mano | Illustrator | Marchio originale e registrabile |
+| Produzione | Scontorni, estensioni, mockup, varianti di formato | Photoshop AI, Firefly, Express | Tempi più corti |
+| Impaginazione ripetitiva | Cataloghi, listini, menu, schede, biglietti per tutto lo staff | InDesign Data Merge + script | Zero errori di copia |
+| Controllo pre-stampa | Verifiche automatiche su testi, immagini, colori | Preflight, script | Nessuna sorpresa in stampa |
+| Sito web | Dal design al sito online | Claude Code, GitHub Pages | Sito veloce, curato, coerente |
+
+**Nota di trasparenza (da mettere sul sito):** *"Uso l'intelligenza artificiale per ricerca, bozze, testi e lavori ripetitivi. Ogni marchio è disegnato a mano e ogni file è controllato da me prima della stampa."*
+
+---
+
+## 7. Clienti e mercato: tutta Italia
+
+**Target:** tutti, con 4 segmenti da comunicare in modo esplicito:
+1. **Nuove attività e professionisti** → pacchetti Start e Brand completo.
+2. **PMI con prodotti** (produttori, alimentare, cosmetica, arredo) → packaging, etichette, isa catalog.
+3. **Ristorazione e hospitality** → menu, carte vini, insegne, materiali coordinati.
+4. **Aziende che vanno in fiera / fanno eventi** → kit fiera, cataloghi, grande formato.
+
+**Lavorare in tutta Italia, a distanza:**
+- call di brief online (Meet/Zoom) + questionario guidato;
+- presentazione dei progetti in PDF o pagina web privata;
+- campioni carta e prove colore spediti prima della tiratura;
+- spedizione degli stampati con corriere, inclusa nel preventivo o a parte;
+- canali: sito + Google Business Profile, Instagram e LinkedIn con prima/dopo, Behance, passaparola dei clienti della tipografia.
+
+**Lingue:** italiano e spagnolo (più inglese per i testi): utile per aziende che esportano e per attività latinoamericane in Italia.
+
+---
+
+## 8. Tipografia partner e Partita IVA (da verificare con un commercialista)
+
+### Come parlare della tipografia
+Non "lavoro in una tipografia", ma **"collaboro con una tipografia partner e seguo ogni stampa di persona"**. Più forte commercialmente e non dice nulla sul tuo tipo di rapporto.
+
+> ⚠️ Prima di vendere stampa a nome tuo, verifica con la tipografia (e con il tuo contratto attuale, se ce n'è uno) che sia d'accordo, a quali prezzi e se ci sono vincoli o patti di non concorrenza sui clienti.
+
+### Partita IVA: punti da portare al commercialista
+Le informazioni seguenti sono orientative, dalle guide pubbliche 2026; le decisioni vanno prese con un commercialista.
+- **Regime forfettario:** imposta sostitutiva al **5% per i primi 5 anni** (poi 15%), limite ricavi **85.000 €/anno**, coefficiente di redditività del 78% per le attività di design.
+- **Codice ATECO:** per grafica e web design le guide indicano il 74.10.30 ("altre attività di design"); con la classificazione ATECO 2025 alcuni codici sono stati rinumerati, quindi va confermato. Se rivendi stampa può servire un **secondo codice** (commercio o intermediazione), con possibili effetti su INPS (gestione separata vs commercianti).
+- **Contributi:** in gestione separata INPS circa il 26% del reddito (24% se hai già un'altra copertura previdenziale, es. lavoro dipendente).
+- **La questione stampa (la più importante):** nel forfettario **i costi non si scaricano**. Se la tipografia fattura a te e tu rifatturi al cliente, la stampa diventa tuo ricavo: paghi tasse e contributi anche su quella e ti avvicini prima al limite di 85.000 €. Tre opzioni da valutare:
+  1. **La tipografia fattura la stampa direttamente al cliente**, tu fatturi solo design e gestione (+ eventuale commissione concordata con la tipografia). Più semplice.
+  2. **Spese anticipate in nome e per conto del cliente** (art. 15 DPR 633/72): fattura della tipografia intestata al cliente, tu anticipi e riaddebiti senza che diventi ricavo tuo.
+  3. **Rivendita vera e propria** (compri e rivendi con ricarico): più margine, ma conviene solo se i numeri reggono; valutare col commercialista.
+  Per il cliente resta comunque **un unico preventivo chiavi in mano**: cambia solo come vengono emesse le fatture.
+- **Contratti:** preventivo firmato con acconto (es. 40-50%), numero di revisioni incluse, cessione dei diritti sul marchio alla consegna e saldo.
+
+---
+
+## 9. Preview delle modifiche ai materiali esistenti
+
+**Niente di quanto segue è stato ancora applicato.** Dimmi quali punti approvi (anche solo alcuni) e procedo.
+
+### 9.1 Portfolio one page (`index.html`)
+
+| Dove | Oggi | Proposta |
+|---|---|---|
+| `<title>` e meta | "isa design · Branding e web design" | "isa design · Design, automazione e stampa chiavi in mano" |
+| Sottotitolo hero | "Branding, web & identità visiva" | "Dall'idea alla carta. Tutto in un solo posto." |
+| Testo "Studio di design" | "Do vita al brand che hai sempre sognato: progetto il branding, il sito web e tutto ciò che serve..." | "Progetto il tuo brand, lo automatizzo con l'AI e lo porto in stampa: logo, sito, cataloghi, packaging e ogni stampato. Un'unica referente, dall'idea alla consegna." |
+| Nastro scorrevole | Branding ✦ Web design ✦ Packaging ✦ Social media ✦ Cancelleria | Branding ✦ Stampa ✦ Cataloghi automatici ✦ Packaging ✦ Web design ✦ Grande formato ✦ AI design |
+| Chi sono, 2° paragrafo | "Oggi lavoro anche come grafica in una tipografia..." | "Collaboro con una tipografia partner e seguo ogni stampa di persona: carte, colori e finiture sono scelti insieme e i tuoi file nascono pronti per la produzione. Uso l'AI per velocizzare ricerca, bozze e lavori ripetitivi; il disegno e le scelte restano miei." |
+| Sezione Servizi | Solo 5 "chip" | Nuova sezione con 4-6 card: Brand chiavi in mano, Stampa e produzione, isa catalog, Packaging & etichette, Sito web, Eventi e fiere. Prezzi "a partire da" opzionali |
+| Nuova sezione "Come lavoro" | (non c'è) | 5 passi: Brief guidato → Concept → Design → Stampa e controllo → Consegna, con icone e nota di trasparenza sull'AI |
+| Nuovo progetto | (non c'è) | Caso dimostrativo "isa catalog: da Excel a catalogo stampato" (dopo che l'avrai creato) |
+| Footer / contatti | "Creiamo il tuo brand?" | "Progettiamo e stampiamo il tuo brand? Lavoro in tutta Italia." |
+
+### 9.2 Brand identity e stampati (`brand-identity/`)
+
+| File | Proposta |
+|---|---|
+| Biglietto da visita 85×55 | Ruolo da "Brand & web designer" a **"Design & stampa · chiavi in mano"**; claim sul retro |
+| Flyer A5 | Nuovo titolo con il claim; servizi riorganizzati (Brand, Stampa, Cataloghi automatici, Packaging, Web); processo in 5 passi con la fase "Stampa e consegna"; riga "Lavoro in tutta Italia" |
+| Brochure portfolio A5 16 pag. | Pagina "Chi sono" riscritta (tipografia partner + AI); nuova doppia pagina "Dall'idea alla carta" (processo) e una pagina dedicata a isa catalog |
+| Presentazione clienti (11 slide) | Slide di posizionamento con i 4 pilastri; pacchetti aggiornati con stampa inclusa; slide isa catalog; slide "Come uso l'AI" |
+| Brand guidelines | Aggiunta del claim, del tono di voce ("caldo ma concreto, premium ma diretto") e delle parole chiave da usare/evitare |
+| Nuovo (facoltativo) | One-pager / scheda PDF del servizio isa catalog da mandare via email alle aziende |
+
+Palette (lilla #D9C9DB e prugna #3A2338), logo e font **non cambiano**.
+
+### 9.3 Ricerca competitor (`research/competitor-designer-ai-2026.md`)
+
+| Punto | Proposta |
+|---|---|
+| Frase di posizionamento (sez. 5) | Sostituire "Brand identity con mestiere da stampa e velocità da AI" con il nuovo claim e rimandare a questa analisi |
+| Profili competitor | Aggiungere due profili: **tipografie con ufficio grafico/stampa online** e **distributori di automazione cataloghi** (Lithos/EasyCatalog) |
+| Pacchetti | Allineare alla tabella della sezione 4 (stampa inclusa, isa catalog) |
+| Formulazione sulla tipografia | Da "lavori in una tipografia" a "tipografia partner" |
+
+---
+
+## 10. Prompt riutilizzabile
+
+Da incollare in Claude o ChatGPT quando vuoi testi, preventivi o materiali coerenti con il nuovo posizionamento. Sostituisci le parti tra [parentesi quadre].
+
+```text
+Sei il direttore creativo e copywriter di isa design, studio italiano di Isabel (Isa),
+graphic designer venezuelana in Italia dal 2022, brand designer dal 2018.
+
+POSIZIONAMENTO
+- isa design porta un brand dall'idea alla carta stampata (e online), tutto chiavi in mano,
+  con un'unica referente.
+- Usa l'AI per automatizzare le fasi ripetitive del design (ricerca, bozze, testi, traduzioni,
+  impaginazione di cataloghi e listini, controlli pre-stampa). Il marchio e le scelte
+  creative sono sempre fatti a mano da Isa.
+- Collabora con una tipografia partner e segue ogni stampa di persona: tutti i formati
+  (cancelleria, brochure, cataloghi, menu, etichette, packaging, grande formato, editoria).
+- Servizio di punta: "isa catalog", cataloghi e listini generati da Excel o gestionale
+  e aggiornati in poche ore.
+- Clienti: aziende, PMI, professionisti, ristorazione, eventi, in tutta Italia.
+- Fascia premium: si vende il risultato finito, a pacchetto, mai a ore e mai "costo meno
+  perché uso l'AI".
+
+CLAIM: "Dall'idea alla carta. Tutto in un solo posto."  Firma: "Progettato con amore."
+
+TONO DI VOCE
+Italiano, caldo ma concreto, premium ma diretto. Frasi brevi, "tu" al cliente.
+Niente gergo tecnico se non serve. Niente promesse esagerate. Non dire mai che Isa è
+dipendente della tipografia: è una "tipografia partner".
+
+BRAND: palette lilla #D9C9DB e prugna #3A2338, font Fraunces (titoli) e DM Sans (testi).
+
+COMPITO
+[Esempio: scrivi i testi per il flyer A5 fronte/retro dedicato a isa catalog, con
+titolo, 3 benefici, 4 passi del processo e call to action.]
+
+CLIENTE / CONTESTO (se presente)
+[settore, obiettivo, budget, scadenza, formati, quantità]
+
+FORMATO DI RISPOSTA
+[Esempio: 3 versioni alternative, ciascuna max 80 parole, più un titolo per ognuna.]
+```
+
+**Varianti rapide del COMPITO:**
+- *Preventivo:* "Scrivi un preventivo chiavi in mano per [cliente] con design, stampa di [formati e quantità] e consegna, voci separate, acconto 40%, 2 revisioni incluse."
+- *Brief:* "Prepara 12 domande di brief per un cliente del settore [settore] che vuole [obiettivo]."
+- *Post social:* "Scrivi 5 post Instagram prima/dopo per il progetto [nome], con caption max 60 parole e 5 hashtag."
+- *Catalogo:* "Ecco un Excel di prodotti [incolla]: uniforma le descrizioni (breve 15 parole, lunga 50), segnala dati mancanti e traduci in inglese."
+- *Email a un'azienda:* "Scrivi un'email di presentazione di isa catalog a [tipo di azienda], max 120 parole, con un invito a una call di 15 minuti."
+
+---
+
+## 11. Prossimi passi consigliati
+
+1. **Tu:** scegli il claim (consigliato o alternativo) e approva i punti della sezione 9 che vuoi applicare.
+2. **Tu:** parla con la tipografia (prezzi riservati, chi fattura la stampa) e prendi appuntamento col commercialista per la P.IVA.
+3. **Io, al tuo via:** aggiorno sito, stampati e ricerca competitor; preparo il one-pager di isa catalog.
+4. **Insieme:** creiamo il caso dimostrativo di isa catalog (Excel di esempio + catalogo generato).
+5. **Poi:** listino pacchetti definitivo con i prezzi reali di stampa.
+
+---
+
+## Fonti
+- Lithos, *EasyCatalog*: https://lithos.it/easycatalog
+- CentroFiscale, *Partita IVA web designer e grafico 2026*: https://centrofiscale.com/partita-iva-web-designer-grafico-2026/
+- Fiscal Focus, *Forfettari. Le spese in nome e per conto non concorrono al plafond*: https://www.fiscal-focus.it/quotidiano/il-quotidiano/articoli-fisco/forfettari-le-spese-in-nome-e-per-conto-non-concorrono-al-plafond,3,110477
+- Fiscozen, *Spese anticipate art. 15*: https://www.fiscozen.it/guide/spese-anticipate-art-15/
+- PartitaIVA.it, *Coefficienti di redditività per codice ATECO 2026*: https://www.partitaiva.it/coefficienti-redditivita-codice-ateco/
+- Ricerca interna: `research/competitor-designer-ai-2026.md`
+
+*I prezzi sono indicativi e vanno tarati sui costi reali di stampa. Le note fiscali sono orientative e non sostituiscono il parere di un commercialista.*
