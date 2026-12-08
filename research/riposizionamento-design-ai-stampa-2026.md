@@ -1,7 +1,7 @@
 # Riposizionamento isa design: dal design alla stampa, con l'AI
 
 **Per:** isa design (Isabel) · **Data:** 8 dicembre 2026
-**Stato:** analisi e **preview** · revisione 1 (changelog in fondo, sezione 12). Nessun materiale esistente è stato modificato: le modifiche della sezione 9 si applicano solo dopo il tuo via.
+**Stato:** analisi e **preview** · revisioni 1-2 (changelog in fondo, sezione 12). Nessun materiale esistente è stato modificato: le modifiche della sezione 9 si applicano solo dopo il tuo via.
 
 ---
 
@@ -47,11 +47,13 @@ Riprende e aggiorna `research/competitor-designer-ai-2026.md`.
 
 | Concorrente | Cosa offre | Cosa gli manca | Come ti differenzi |
 |---|---|---|---|
-| Agenzie di comunicazione | Strategia, design, campagne | Stampa esternalizzata, costi e passaggi in più | Una sola filiera, tempi più corti |
+| Agenzie di branding con print (es. velvele, IIOII, jekyll & hyde su Clutch) | Strategia, design, packaging | Progetto minimo spesso 5.000-10.000 $+, stampa esternalizzata | Qualità d'agenzia a prezzi da studio, una sola filiera |
 | Tipografie con "ufficio grafico" | Stampa, grafica base inclusa | Brand strategico, cura creativa, web | Design di livello + stessa praticità |
-| Tipografie online (stampa web) | Prezzo basso, volumi | Zero consulenza, il file lo devi fare tu | Ti consegno il risultato, non un modulo d'upload |
+| Tipografie online (Pixartprinting "Design Care", MOO Design Services, Sprint24) | Prezzo basso, volumi, **anche un servizio grafico** (2 proposte + 3 revisioni; MOO in abbonamento 130-600 €/anno) | Nessuna strategia di brand, nessuna referente fissa, nessuna consulenza su carte e finiture | Brand progettato, persona unica, stampa seguita di persona |
 | Freelance "AI branding" da marketplace | Prezzo basso, velocità | Qualità generica, nessuna competenza di stampa | Mestiere + controllo produzione |
 | Distributori di automazione (es. Lithos/EasyCatalog) | Software e consulenza per grandi aziende | Pensati per team marketing interni e grandi cataloghi | Servizio "fatto per te" anche per PMI con 50-2.000 prodotti |
+
+**Attenzione (revisione 2):** "grafica + stampa" da solo non basta come differenza, perché le grandi tipografie online lo offrono già. La promessa deve unire **brand strategico + stampa seguita di persona + automazione + una sola referente**. Dettagli e mappa completa in `research/competitor-designer-ai-2026.md`, sezione 7.
 
 **Il buco di mercato:** PMI e professionisti che hanno bisogno di **molti stampati coerenti** (cataloghi, listini, menu, etichette, packaging, materiale per fiere) ma non hanno un ufficio marketing. Oggi coordinano da soli 2-3 fornitori. Tu li sostituisci tutti.
 
@@ -346,6 +348,19 @@ Passaggio da revisore: ho riletto l'analisi cercando affermazioni non verificate
 **Cosa ho imparato (regole per le prossime revisioni)**
 - Ogni dato fiscale va controllato sulla classificazione e sulle aliquote dell'anno corrente, non sulle guide più citate.
 - Le affermazioni di unicità ("nessuno fa X") vanno sempre provate con esempi o ammorbidite.
+
+### Revisione 2 · 8 dicembre 2026, 22:30
+Focus: concorrenti italiani per "design + stampa". Aggiunta la sezione 7 alla ricerca competitor (tipografie online con servizio grafico, tipografie locali con ufficio grafico, agenzie di branding con print, automazione cataloghi).
+
+**Errori corretti**
+- *Ipotesi di unicità smentita in parte:* Pixartprinting (Design Care), MOO (Design Services da 130 a 600 €/anno) e Sprint24 offrono già grafica + stampa. Ho riscritto la tabella concorrenti (sezione 2) e aggiunto un avviso: la differenza non è "faccio anche la stampa", ma brand strategico + stampa seguita di persona + automazione + referente unica.
+- *Agenzie:* la riga generica è stata sostituita con esempi reali da Clutch (progetto minimo 1.000-10.000 $+, 50-199 $/h), che confermano lo spazio per un'offerta premium sotto la soglia d'agenzia.
+
+**Indicazioni per il claim:** "Dall'idea alla carta. Tutto in un solo posto." resta valido, ma nel sottotitolo va sempre esplicitata la parte che i concorrenti non hanno (es. "Brand progettato con cura, stampa seguita di persona, una sola referente").
+
+**Lezioni**
+- Prima di dichiarare un vantaggio, cercare chi lo offre già tra i grandi player online, non solo tra i freelance.
+- I prezzi delle agenzie su Clutch sono in dollari e auto-dichiarati: usarli come ordine di grandezza.
 
 ## Fonti
 - Lithos, *EasyCatalog*: https://lithos.it/easycatalog

@@ -1,6 +1,7 @@
 # Ricerca competitor: designer "Adobe + AI" nel mondo
 
 **Per:** isa design (Isabel) · **Data:** 6 dicembre 2026
+**Aggiornamento 8 dicembre 2026:** aggiunta la sezione 7, competitor italiani per il nuovo posizionamento "design + AI + stampa chiavi in mano" (vedi `research/riposizionamento-design-ai-stampa-2026.md`).
 **Domanda:** chi sono i designer che usano Adobe professionalmente da circa 10 anni e oggi integrano Claude e altre AI nel lavoro ("design with AI")? Come si posizionano, quanto chiedono, che strumenti usano, e cosa può imparare e applicare isa design?
 
 ---
@@ -163,3 +164,56 @@ Aggiungi al sito una breve nota: *"Uso l'AI per ricerca, esplorazione e produzio
 - Lovart, *AI Design Freelance Pricing Guide 2026*: https://www.lovart.ai/it/blog/ai-design-freelance-pricing-guide-2026
 - Brainy, *AI-augmented design pricing*: https://brainy.ink/paper/ai-augmented-design-pricing
 - CentroFiscale, *Partita IVA web designer e grafico 2026*: https://centrofiscale.com/partita-iva-web-designer-grafico-2026/
+
+---
+
+## 7. Aggiornamento: competitor per il posizionamento "design + AI + stampa" (dicembre 2026)
+
+Con il nuovo posizionamento (dall'idea alla carta, chiavi in mano) i concorrenti diretti non sono più solo i designer "Adobe + AI", ma anche chi **vende stampa con un po' di grafica** e chi **vende grafica con la stampa esternalizzata**. Ho mappato quattro gruppi nuovi.
+
+### F. Tipografie online con servizio grafico
+- **Pixartprinting, "Design Care":** un progettista crea il file da zero (2 proposte + fino a 3 giri di modifiche) o rivede un file esistente, per volantini, biglietti, etichette, adesivi, packaging, poster e banner. Prezzi non pubblicati sulla pagina; nessuna consulenza di brand strategico.
+- **MOO, Design Services:** designer interni "a chiamata", revisioni, controllo qualità e template personalizzati, venduti come **abbonamento annuale da 130 € a 600 €**.
+- **Sprint24:** tipografia online attiva da oltre 20 anni; punta su aiuto nella scelta dei supporti, **controllo professionale dei file** e stampa prioritaria per le aziende.
+- **Mercato:** il web-to-print continua a crescere (stima globale +5,2% annuo 2024-2032); i prodotti più richiesti sono biglietti, brochure, cartelline, flyer, cataloghi, poster, adesivi e packaging.
+- **Cosa imparare:** **"grafica + stampa" da solo non è più un elemento distintivo**: i grandi stampatori online lo offrono già, a basso prezzo e senza contatto umano continuativo. La differenza deve stare in brand strategico, persona unica di riferimento, consulenza su carte e finiture, automazione dei cataloghi.
+
+### G. Tipografie locali con ufficio grafico e studi grafici con stampa digitale
+- **Esempi:** decine di attività nelle directory italiane (es. Reteimprese, Virgilio) che si presentano come "studio grafico con stampa digitale" o "tipografia con ufficio grafico interno" (es. Graf, Roma).
+- **Come lavorano:** grafica spesso inclusa o a basso costo per vendere la stampa; servizio locale; poca comunicazione online e pochi portfolio curati.
+- **Cosa imparare:** sono il concorrente più vicino per prezzo, ma raramente comunicano brand identity, metodo o AI. Un portfolio curato e un metodo raccontato bene ti distinguono subito.
+
+### H. Agenzie di branding con print design
+- **Esempi (Clutch, print design Italia, dicembre 2026):** *velvele* (Milano, progetto minimo 10.000 $+, branding 50%, print, packaging); *IIOII* (Viareggio, minimo 5.000 $+, 50-99 $/h); *jekyll & hyde* (Milano, minimo 10.000 $+); *InnoBrain* (Bologna, minimo 10.000 $+, 150-199 $/h); *Smith Lumen* (Milano, branding e packaging).
+- **Range:** progetto minimo tra 1.000 $ e 10.000 $+, tariffe dichiarate 50-199 $/h; team di 2-9 persone. La stampa è una parte minore dei servizi (10-20%) e di solito è affidata a fornitori esterni.
+- **Cosa imparare:** il premium "brand + stampa" esiste ed è pagato bene, ma parte da soglie alte. C'è spazio sotto, per PMI che vogliono qualità d'agenzia a 1.500-7.000 €.
+
+### I. Automazione cataloghi (software + consulenza)
+- **Esempio:** *Lithos*, distributore italiano di **EasyCatalog** (plugin InDesign che impagina cataloghi e listini da Excel, database, PIM, ERP). Offre consulenza sui dati e soluzioni su misura, a preventivo.
+- **A chi si rivolge:** team marketing di aziende manifatturiere con cataloghi grandi e multilingua.
+- **Cosa imparare:** chi vende il software lascia scoperte le PMI senza team interno. Un servizio "catalogo fatto per te" con stampa inclusa occupa questo spazio.
+
+### D (aggiornato). Freelance da marketplace
+- Esempio Fiverr Italia: brochure 4 facciate, grafica personalizzata e file pronti per la stampa, **350 $**, 5 giorni, 2 revisioni. Stampa esclusa.
+
+### Mappa riassuntiva
+
+| Gruppo | Design strategico | Stampa gestita | AI / automazione | Prezzo | Contatto personale |
+|---|---|---|---|---|---|
+| Tipografie online (F) | Basso | Sì | Bassa (web-to-print) | Basso | Basso |
+| Tipografie locali (G) | Basso-medio | Sì | Bassa | Basso | Medio |
+| Agenzie branding (H) | Alto | Esterna | Variabile | Alto (5-10k $+) | Medio |
+| Automazione cataloghi (I) | Basso | No | Alta | Preventivo | Medio |
+| Marketplace (D) | Basso | No | Variabile | Molto basso | Basso |
+| **isa design** | **Alto** | **Sì, seguita di persona** | **Alta** | **Medio-alto** | **Alto** |
+
+**Conclusione:** lo spazio libero è "qualità d'agenzia + stampa seguita di persona + automazione, a prezzi da studio". Il messaggio non deve essere solo "faccio anche la stampa" (lo fanno già Pixartprinting e le tipografie), ma **"un brand progettato bene, prodotto senza errori e aggiornato in fretta, con una sola persona di riferimento"**.
+
+### Fonti aggiunte
+- Pixartprinting, *Design Care*: https://pixartprinting.co.uk/design-care/
+- MOO, *Servizi di design*: https://www.moo.com/it/business-printing-services/design-services
+- Italpress, *Servizi di stampa: in Italia cresce ancora il web to print* (aprile 2025): https://www.italpress.com/?p=520183
+- Clutch, *Top Print Designers in Italy*: https://clutch.co/it/agencies/print-design
+- Reteimprese, *Graf, lo Studio Grafico con stampa digitale a Roma*: https://www.reteimprese.it/grafroma
+- Lithos, *EasyCatalog*: https://lithos.it/easycatalog
+- Fiverr, esempio brochure: https://it.fiverr.com/mattdesigner/create-a-brochure-or-leaflet-for-your-business
