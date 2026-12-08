@@ -1,14 +1,14 @@
 # Riposizionamento isa design: dal design alla stampa, con l'AI
 
 **Per:** isa design (Isabel) · **Data:** 8 dicembre 2026
-**Stato:** analisi e **preview**. Nessun materiale esistente è stato modificato: le modifiche della sezione 9 si applicano solo dopo il tuo via.
+**Stato:** analisi e **preview** · revisione 1 (changelog in fondo, sezione 12). Nessun materiale esistente è stato modificato: le modifiche della sezione 9 si applicano solo dopo il tuo via.
 
 ---
 
 ## 0. In sintesi
 
 1. **Il nuovo posizionamento:** isa design è lo studio che porta un brand **dall'idea alla carta stampata (e online)**, tutto chiavi in mano, con un'unica referente. L'AI automatizza le fasi ripetitive del design, il mestiere di stampa garantisce che il risultato funzioni davvero.
-2. **Il vantaggio raro:** quasi nessuno in Italia unisce tre cose: design di brand, automazione con l'AI e controllo diretto della produzione in tipografia. Le agenzie hanno il design ma non la stampa; le tipografie hanno la stampa ma non il design strategico; i freelance "AI" non sanno preparare un esecutivo CMYK.
+2. **Il vantaggio raro (ipotesi da verificare nelle revisioni):** pochi in Italia comunicano insieme tre cose: design di brand, automazione con l'AI e controllo diretto della produzione in tipografia. Le agenzie hanno il design ma non la stampa; le tipografie hanno la stampa ma non il design strategico; i freelance "AI" non sanno preparare un esecutivo CMYK.
 3. **Il servizio nuovo:** *isa catalog*, cataloghi, listini e schede prodotto generati da Excel o gestionale e aggiornati in minuti. È ispirato a EasyCatalog (plugin InDesign distribuito in Italia da Lithos) ma costruito con strumenti tuoi: InDesign Data Merge, script, Python e Claude.
 4. **Prezzo premium:** si vende il risultato finito (stampato e consegnato), a pacchetto, mai a ore e mai "costo meno perché uso l'AI".
 5. **Claim consigliato:** *"Dall'idea alla carta. Tutto in un solo posto."* (alternative nella sezione 3).
@@ -213,8 +213,8 @@ Non "lavoro in una tipografia", ma **"collaboro con una tipografia partner e seg
 ### Partita IVA: punti da portare al commercialista
 Le informazioni seguenti sono orientative, dalle guide pubbliche 2026; le decisioni vanno prese con un commercialista.
 - **Regime forfettario:** imposta sostitutiva al **5% per i primi 5 anni** (poi 15%), limite ricavi **85.000 €/anno**, coefficiente di redditività del 78% per le attività di design.
-- **Codice ATECO:** per grafica e web design le guide indicano il 74.10.30 ("altre attività di design"); con la classificazione ATECO 2025 alcuni codici sono stati rinumerati, quindi va confermato. Se rivendi stampa può servire un **secondo codice** (commercio o intermediazione), con possibili effetti su INPS (gestione separata vs commercianti).
-- **Contributi:** in gestione separata INPS circa il 26% del reddito (24% se hai già un'altra copertura previdenziale, es. lavoro dipendente).
+- **Codice ATECO:** dal 2025 vale la nuova classificazione ATECO 2025. Per la grafica il codice indicato dalle guide 2026 è il **74.12.09** ("altre attività di progettazione grafica e di comunicazione visiva": grafica, impaginazione, brand identity, illustrazione, leggera prestampa). Il 74.10.30 che citano alcune guide è il codice della vecchia classificazione. La stampa industriale è un'altra sezione (18) e la **vendita di stampati può richiedere un codice di commercio** separato.
+- **Contributi:** da libera professionista senza negozio né dipendenti, gestione separata INPS al **26,07%** del reddito (aliquota ridotta se hai già un'altra copertura previdenziale, es. lavoro dipendente). Se apri come **ditta individuale con vendita di stampati** si entra nella gestione commercianti: contributo fisso di circa 4.600 €/anno anche a reddito basso (riducibile del 35% per i forfettari). È un costo importante da valutare prima di scegliere la strada "rivendita".
 - **La questione stampa (la più importante):** nel forfettario **i costi non si scaricano**. Se la tipografia fattura a te e tu rifatturi al cliente, la stampa diventa tuo ricavo: paghi tasse e contributi anche su quella e ti avvicini prima al limite di 85.000 €. Tre opzioni da valutare:
   1. **La tipografia fattura la stampa direttamente al cliente**, tu fatturi solo design e gestione (+ eventuale commissione concordata con la tipografia). Più semplice.
   2. **Spese anticipate in nome e per conto del cliente** (art. 15 DPR 633/72): fattura della tipografia intestata al cliente, tu anticipi e riaddebiti senza che diventi ricavo tuo.
@@ -327,11 +327,34 @@ FORMATO DI RISPOSTA
 
 ---
 
+## 12. Revisione critica e changelog
+
+### Revisione 1 · 8 dicembre 2026, 19:45 (ora italiana)
+Passaggio da revisore: ho riletto l'analisi cercando affermazioni non verificate e punti deboli.
+
+**Errori corretti**
+- *Codice ATECO:* avevo indicato 74.10.30, che è della vecchia classificazione. Con ATECO 2025 il codice per la grafica è **74.12.09**. Corretto in sezione 8.
+- *INPS:* mancava il costo fisso della gestione commercianti (circa 4.600 €/anno) se si apre con vendita di stampati. Aggiunto: cambia la convenienza dell'opzione "rivendita".
+- *"Quasi nessuno in Italia unisce design, AI e stampa":* affermazione forte senza prove. Riformulata come ipotesi; da verificare con una ricerca su studi e tipografie italiane che offrono "grafica + stampa chiavi in mano".
+
+**Punti deboli ancora aperti (da approfondire nelle prossime revisioni)**
+- Concorrenza diretta italiana: tipografie con studio grafico interno e stampa online con servizio grafico (prezzi e promesse reali).
+- Prezzi dei pacchetti con stampa inclusa: i numeri sono stime, vanno confrontati con listini reali (es. 500 biglietti, brochure A5, cataloghi 32 pagine).
+- isa catalog: verificare i limiti reali di InDesign Data Merge (tabelle, varianti, immagini multiple) e le alternative (script, altri plugin) per capire quanto è sostenibile il servizio senza EasyCatalog.
+- Domanda di mercato per cataloghi automatizzati nelle PMI italiane.
+
+**Cosa ho imparato (regole per le prossime revisioni)**
+- Ogni dato fiscale va controllato sulla classificazione e sulle aliquote dell'anno corrente, non sulle guide più citate.
+- Le affermazioni di unicità ("nessuno fa X") vanno sempre provate con esempi o ammorbidite.
+
 ## Fonti
 - Lithos, *EasyCatalog*: https://lithos.it/easycatalog
 - CentroFiscale, *Partita IVA web designer e grafico 2026*: https://centrofiscale.com/partita-iva-web-designer-grafico-2026/
 - Fiscal Focus, *Forfettari. Le spese in nome e per conto non concorrono al plafond*: https://www.fiscal-focus.it/quotidiano/il-quotidiano/articoli-fisco/forfettari-le-spese-in-nome-e-per-conto-non-concorrono-al-plafond,3,110477
 - Fiscozen, *Spese anticipate art. 15*: https://www.fiscozen.it/guide/spese-anticipate-art-15/
+- Fiscozen, *Codice ATECO 74.12.09 grafico*: https://www.fiscozen.it/guide/codice-ateco-grafico/
+- Fiscozen, *Codice ATECO grafica e stampa*: https://www.fiscozen.it/guide/codice-ateco-grafica-e-stampa/
+- codiceateco.it, *Altre attività di progettazione grafica e di comunicazione visiva (ATECO 2025)*: https://codiceateco.it/categoria/altre-attivita-di-progettazione-grafica-e-di-comunicazione-visiva
 - PartitaIVA.it, *Coefficienti di redditività per codice ATECO 2026*: https://www.partitaiva.it/coefficienti-redditivita-codice-ateco/
 - Ricerca interna: `research/competitor-designer-ai-2026.md`
 
