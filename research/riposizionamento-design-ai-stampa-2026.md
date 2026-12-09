@@ -1,7 +1,7 @@
 # Riposizionamento isa design: dal design alla stampa, con l'AI
 
 **Per:** isa design (Isabel) · **Data:** 8 dicembre 2026
-**Stato:** analisi e **preview** · revisioni 1-3 (changelog in fondo, sezione 12). Nessun materiale esistente è stato modificato: le modifiche della sezione 9 si applicano solo dopo il tuo via.
+**Stato:** analisi e **preview** · revisioni 1-4 (changelog in fondo, sezione 12). Nessun materiale esistente è stato modificato: le modifiche della sezione 9 si applicano solo dopo il tuo via.
 
 ---
 
@@ -51,7 +51,7 @@ Riprende e aggiorna `research/competitor-designer-ai-2026.md`.
 | Tipografie con "ufficio grafico" | Stampa, grafica base inclusa | Brand strategico, cura creativa, web | Design di livello + stessa praticità |
 | Tipografie online (Pixartprinting "Design Care", MOO Design Services, Sprint24) | Prezzo basso, volumi, **anche un servizio grafico** (2 proposte + 3 revisioni; MOO in abbonamento 130-600 €/anno) | Nessuna strategia di brand, nessuna referente fissa, nessuna consulenza su carte e finiture | Brand progettato, persona unica, stampa seguita di persona |
 | Freelance "AI branding" da marketplace | Prezzo basso, velocità | Qualità generica, nessuna competenza di stampa | Mestiere + controllo produzione |
-| Distributori di automazione (es. Lithos/EasyCatalog) | Software e consulenza per grandi aziende | Pensati per team marketing interni e grandi cataloghi | Servizio "fatto per te" anche per PMI con 50-2.000 prodotti |
+| Automazione cataloghi (Lithos/EasyCatalog, Pagination, Catalogy) | Software, piattaforme cloud e anche servizio completo (Lithos) per aziende con molti prodotti | Pensati per aziende strutturate; brand design e stampa non dichiarati | Servizio "fatto per te" per PMI con 50-1.000 prodotti, con brand e stampa |
 
 **Attenzione (revisione 2):** "grafica + stampa" da solo non basta come differenza, perché le grandi tipografie online lo offrono già. La promessa deve unire **brand strategico + stampa seguita di persona + automazione + una sola referente**. Dettagli e mappa completa in `research/competitor-designer-ai-2026.md`, sezione 7.
 
@@ -149,6 +149,26 @@ Tu non vendi un software: vendi **il catalogo finito e sempre aggiornabile**, al
 | Digitale | PDF sfogliabile, link QR, eventuale versione web | Catalogo da inviare e da mettere sul sito |
 
 Se un cliente cresce molto (migliaia di codici, più lingue, collegamento diretto al gestionale), si può valutare in seguito una licenza EasyCatalog o strumenti simili: il servizio resta tuo, cambia solo il motore.
+
+### Quale motore usare (revisione 4)
+
+| Livello | Strumento | Costo | Va bene per | Limiti |
+|---|---|---|---|---|
+| 1 | **InDesign Data Merge** (incluso) + script | 0 € | Schede uniformi, griglie di prodotti, etichette, biglietti per tutto lo staff, menu | Solo CSV; layout rigido; difficile con più immagini per prodotto, famiglie di varianti, tabelle con righe variabili; ogni aggiornamento è un nuovo merge |
+| 1 bis | **HTML/CSS → PDF + Python** (lo stesso metodo usato per la brochure isa design) | 0 € | Listini tabellari, aggiornamenti frequenti, versioni in più lingue | Niente file InDesign nativo da consegnare; serve cura per il CMYK (Ghostscript) |
+| 2 | **DataLinker** (Teacup Software) | circa 149 $/anno | Aggiornare prezzi e campi in un layout già impaginato, da CSV | Codici a barre con add-on a parte; funzioni avanzate per sviluppatori |
+| 2 | **Cacidi LiveMerge** | circa 479 $/anno | Documenti che si aggiornano quando cambia il file dati | Connessioni a database con driver esterni |
+| 3 | **EasyCatalog** (65bit, in Italia Lithos) | circa 1.900 $ di licenza + aggiornamenti | Cataloghi grandi, database/PIM/ERP, aggiornamenti bidirezionali | Costo alto, curva di apprendimento |
+| alternativa | Piattaforme cloud (Pagination, Catalogy) | abbonamento | Aziende che vogliono fare da sole | Il cliente diventa autonomo: concorrente più che strumento |
+
+**Strategia consigliata:** parti con il **livello 1** (Data Merge, script e HTML→PDF, costo zero) per i primi clienti e il caso dimostrativo. Passa al **livello 2** quando hai un cliente con aggiornamenti frequenti di prezzi. Compra EasyCatalog solo quando 1-2 clienti in abbonamento coprono la licenza. Il cliente non compra mai il software: compra il catalogo aggiornato.
+
+### Concorrenza diretta sul servizio cataloghi
+- **Lithos** non vende solo il plugin: offre anche il **servizio completo** di cataloghi e listini multilingua per aziende con molti prodotti ("estensione del team aziendale"; caso citato: Olimpia Splendid). È il concorrente diretto più forte, ma lavora su aziende strutturate e non dichiara stampa inclusa né brand design.
+- **Pagination** (cloud, multilingua, anche in italiano): genera listini da template InDesign; caso Kate & Kon, grossista di vini austriaco, con listini per più mercati dal 2018.
+- **Catalogy** (piattaforma web): cataloghi digitali sincronizzati con Excel/Google Sheets/PIM, con statistiche.
+
+**Dove si posiziona isa catalog:** PMI con 50-1.000 prodotti che non hanno un team marketing né un PIM, vogliono un catalogo **bello e coerente col brand**, stampato, e aggiornamenti senza imparare un software.
 
 ### Clienti ideali
 Produttori e artigiani con listino (arredo, alimentare, vino, cosmetica, ferramenta, abbigliamento), distributori e grossisti, ristoranti e catene (menu multipli), agenzie immobiliari (schede immobili), concessionari, e-commerce che vogliono anche un catalogo cartaceo, aziende che vanno in fiera.
@@ -392,7 +412,26 @@ Focus: backtest dei prezzi dei pacchetti contro listini di stampa reali e prezzi
 - I prezzi di stampa online sono pubblici: qualsiasi ricarico nascosto è verificabile dal cliente. Il valore va spostato sulla gestione della produzione.
 - Le fonti di prezzo della stampa sono "da" e IVA esclusa: indicarlo sempre.
 
+### Revisione 4 · 9 dicembre 2026, 04:30
+Focus: isa catalog (strumenti, limiti, concorrenti).
+
+**Errori corretti**
+- *Lithos non vende solo il software:* nella prima versione avevo scritto che chi distribuisce l'automazione "lascia scoperte" le aziende senza team interno. In realtà Lithos offre anche il servizio completo di cataloghi e listini. Corretto: il suo target sono aziende strutturate (es. Olimpia Splendid), mentre isa catalog punta su PMI più piccole, con brand e stampa inclusi.
+- *Data Merge sopravvalutato:* funziona bene solo su layout uniformi; per varianti, più immagini e tabelle variabili servono script, HTML→PDF o un plugin. Aggiunta la tabella "Quale motore usare" con costi e limiti.
+
+**Novità**
+- Percorso in 3 livelli (gratis → DataLinker/LiveMerge → EasyCatalog) legato ai ricavi del servizio.
+- Nuovi concorrenti: Pagination e Catalogy (piattaforme cloud).
+
+**Lezioni**
+- Per ogni concorrente, controllare sia il prodotto sia i servizi: chi vende software spesso vende anche il "fatto per te".
+- I confronti tra plugin sono spesso scritti da un concorrente (Pagination, Catalogy): prezzi indicativi, da verificare sui siti dei produttori.
+
 ## Fonti
+- Pagination, *I 5 migliori plugin per cataloghi InDesign*: https://pagination.com/it/indesign-plugins-cataloghi/
+- Pagination, *Automazione di listini per distributori di bevande*: https://pagination.com/it/?p=1003236
+- Catalogy, *InDesign catalog automation alternatives*: https://www.catalogy.com/blog/indesign-catalog-automation-alternatives
+- Lithos, *Creazione cataloghi prodotti e listini multilingua*: https://lithos.it/what-we-do/catalogs
 - MOO, *Biglietti da visita Classic*: https://www.moo.com/it/business-cards/original
 - PressUp, *Stampa cataloghi aziendali online 2026*: https://pressup.it/stampa-cataloghi-riviste-brochure-online
 - Fiverr, *Design di cataloghi*: https://it.fiverr.com/categories/graphics-design/catalog-design

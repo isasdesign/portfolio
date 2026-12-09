@@ -191,7 +191,10 @@ Con il nuovo posizionamento (dall'idea alla carta, chiavi in mano) i concorrenti
 ### I. Automazione cataloghi (software + consulenza)
 - **Esempio:** *Lithos*, distributore italiano di **EasyCatalog** (plugin InDesign che impagina cataloghi e listini da Excel, database, PIM, ERP). Offre consulenza sui dati e soluzioni su misura, a preventivo.
 - **A chi si rivolge:** team marketing di aziende manifatturiere con cataloghi grandi e multilingua.
-- **Cosa imparare:** chi vende il software lascia scoperte le PMI senza team interno. Un servizio "catalogo fatto per te" con stampa inclusa occupa questo spazio.
+- **Servizio completo (aggiornamento rev. 4):** Lithos offre anche la realizzazione di cataloghi e listini multilingua per conto del cliente, con metodo in tre fasi ("Facciamo ordine", "Automatizziamo", "Sincronizziamo"); caso citato: Olimpia Splendid. Stampa e brand design non dichiarati.
+- **Piattaforme cloud:** *Pagination* (listini da template InDesign; caso Kate & Kon, grossista di vini austriaco, dal 2018) e *Catalogy* (cataloghi digitali sincronizzati con Excel/Google Sheets/PIM, con statistiche). Rendono il cliente autonomo.
+- **Plugin InDesign (prezzi indicativi, fonte Pagination):** EasyCatalog circa 1.900 $ a licenza; InCatalog 800-1.200 $; Cacidi LiveMerge circa 479 $/anno; DataLinker circa 149 $/anno.
+- **Cosa imparare:** il servizio "fatto per te" esiste già, ma per aziende strutturate con molti prodotti. Lo spazio libero sono le **PMI con 50-1.000 prodotti**, senza PIM né team marketing, che vogliono anche brand e stampa.
 
 ### D (aggiornato). Freelance da marketplace
 - Esempio Fiverr Italia: brochure 4 facciate, grafica personalizzata e file pronti per la stampa, **350 $**, 5 giorni, 2 revisioni. Stampa esclusa.
@@ -216,4 +219,7 @@ Con il nuovo posizionamento (dall'idea alla carta, chiavi in mano) i concorrenti
 - Clutch, *Top Print Designers in Italy*: https://clutch.co/it/agencies/print-design
 - Reteimprese, *Graf, lo Studio Grafico con stampa digitale a Roma*: https://www.reteimprese.it/grafroma
 - Lithos, *EasyCatalog*: https://lithos.it/easycatalog
+- Lithos, *Creazione cataloghi prodotti e listini multilingua*: https://lithos.it/what-we-do/catalogs
+- Pagination, *I 5 migliori plugin per cataloghi InDesign*: https://pagination.com/it/indesign-plugins-cataloghi/
+- Catalogy, *InDesign catalog automation alternatives*: https://www.catalogy.com/blog/indesign-catalog-automation-alternatives
 - Fiverr, esempio brochure: https://it.fiverr.com/mattdesigner/create-a-brochure-or-leaflet-for-your-business
