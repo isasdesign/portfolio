@@ -108,6 +108,8 @@ Non esiste un elenco pubblico di "designer con 10 anni di Adobe che usano Claude
 4. **Trilingue come nicchia.** Brand per attività latinoamericane in Italia ed europee che vogliono entrare in America Latina: IT/ES/EN è un vantaggio che i competitor anglofoni non hanno.
 
 ### Pacchetti (prezzi indicativi per il mercato italiano, fascia media-senior)
+
+> Nota (9 dicembre 2026): prezzi della prima ricerca. La versione aggiornata, con stampa e isa catalog, è nella sezione 4 di `research/riposizionamento-design-ai-stampa-2026.md`.
 | Pacchetto | Contenuto | Prezzo indicativo |
 |---|---|---|
 | **Brand Essentials** | Logo + varianti, palette, font, mini guida, biglietto da visita pronto per la stampa | 1.200–2.500 € |

@@ -1,15 +1,15 @@
 # Riposizionamento isa design: dal design alla stampa, con l'AI
 
 **Per:** isa design (Isabel) · **Data:** 8 dicembre 2026
-**Stato:** analisi e **preview** · revisioni 1-4 (changelog in fondo, sezione 12). Nessun materiale esistente è stato modificato: le modifiche della sezione 9 si applicano solo dopo il tuo via.
+**Stato:** analisi e **preview** · revisioni 1-5, versione finale della notte (changelog in fondo, sezione 12). Nessun materiale esistente è stato modificato: le modifiche della sezione 9 si applicano solo dopo il tuo via.
 
 ---
 
 ## 0. In sintesi
 
 1. **Il nuovo posizionamento:** isa design è lo studio che porta un brand **dall'idea alla carta stampata (e online)**, tutto chiavi in mano, con un'unica referente. L'AI automatizza le fasi ripetitive del design, il mestiere di stampa garantisce che il risultato funzioni davvero.
-2. **Il vantaggio raro (ipotesi da verificare nelle revisioni):** pochi in Italia comunicano insieme tre cose: design di brand, automazione con l'AI e controllo diretto della produzione in tipografia. Le agenzie hanno il design ma non la stampa; le tipografie hanno la stampa ma non il design strategico; i freelance "AI" non sanno preparare un esecutivo CMYK.
-3. **Il servizio nuovo:** *isa catalog*, cataloghi, listini e schede prodotto generati da Excel o gestionale e aggiornati in minuti. È ispirato a EasyCatalog (plugin InDesign distribuito in Italia da Lithos) ma costruito con strumenti tuoi: InDesign Data Merge, script, Python e Claude.
+2. **Il vantaggio (verificato in parte, revisione 2):** "grafica + stampa" da sola **non** è unica: Pixartprinting, MOO e molte tipografie locali la offrono già. Raro è l'insieme di **brand strategico + stampa seguita di persona + automazione con l'AI + una sola referente**, a prezzi sotto le soglie d'agenzia (progetto minimo spesso 5.000-10.000 $+). È qui che va costruita la comunicazione.
+3. **Il servizio nuovo:** *isa catalog*, cataloghi, listini e schede prodotto generati da Excel o gestionale e aggiornati in poche ore. È ispirato a EasyCatalog (plugin InDesign distribuito in Italia da Lithos, che offre anche il servizio completo alle aziende strutturate) ma costruito con strumenti tuoi a costo zero (Data Merge, script, HTML→PDF, Claude) e pensato per PMI con 50-1.000 prodotti.
 4. **Prezzo premium:** si vende il risultato finito (stampato e consegnato), a pacchetto, mai a ore e mai "costo meno perché uso l'AI".
 5. **Claim consigliato:** *"Dall'idea alla carta. Tutto in un solo posto."* (alternative nella sezione 3).
 6. **Prima di partire:** aprire la Partita IVA con un commercialista e decidere come fatturare la stampa (sezione 8): è il punto che cambia di più sui conti.
@@ -66,6 +66,8 @@ Riprende e aggiorna `research/competitor-designer-ai-2026.md`.
 > **Dall'idea alla carta. Tutto in un solo posto.**
 
 Semplice, concreto, dice subito "design + stampa + chiavi in mano". Funziona su sito, biglietto, flyer e firma email.
+
+**Da abbinare sempre a un sottotitolo** con ciò che i concorrenti non hanno (revisione 2), per esempio: *"Brand progettato con cura, stampa seguita di persona, una sola referente."* Da solo il claim potrebbe dirlo anche una tipografia online.
 
 ### Alternative
 
@@ -170,7 +172,7 @@ Se un cliente cresce molto (migliaia di codici, più lingue, collegamento dirett
 
 **Dove si posiziona isa catalog:** PMI con 50-1.000 prodotti che non hanno un team marketing né un PIM, vogliono un catalogo **bello e coerente col brand**, stampato, e aggiornamenti senza imparare un software.
 
-### Clienti ideali
+### Clienti ideali (ipotesi, da validare con i primi contatti)
 Produttori e artigiani con listino (arredo, alimentare, vino, cosmetica, ferramenta, abbigliamento), distributori e grossisti, ristoranti e catene (menu multipli), agenzie immobiliari (schede immobili), concessionari, e-commerce che vogliono anche un catalogo cartaceo, aziende che vanno in fiera.
 
 ### Prezzo indicativo
@@ -181,7 +183,7 @@ Produttori e artigiani con listino (arredo, alimentare, vino, cosmetica, ferrame
 | Aggiornamento solo prezzi (rigenerazione + controllo) | da 250 € a uscita |
 | Aggiornamento con nuovi prodotti, foto e testi | da 450 € a uscita |
 | Abbonamento annuale (fino a 4 aggiornamenti + 1 ristampa gestita) | da 1.500 €/anno |
-| Stampa | secondo tiratura, nello stesso preventivo |
+| Stampa | voce separata nello stesso preventivo, secondo tiratura (vedi sezione 4 e 8) |
 
 **Argomento di vendita:** il primo catalogo costa come uno tradizionale, **ogni aggiornamento costa una frazione** e arriva in giorni, senza errori di copia sui prezzi.
 
@@ -282,12 +284,12 @@ Palette (lilla #D9C9DB e prugna #3A2338), logo e font **non cambiano**.
 
 ### 9.3 Ricerca competitor (`research/competitor-designer-ai-2026.md`)
 
-| Punto | Proposta |
+| Punto | Stato |
 |---|---|
-| Frase di posizionamento (sez. 5) | Sostituire "Brand identity con mestiere da stampa e velocità da AI" con il nuovo claim e rimandare a questa analisi |
-| Profili competitor | Aggiungere due profili: **tipografie con ufficio grafico/stampa online** e **distributori di automazione cataloghi** (Lithos/EasyCatalog) |
-| Pacchetti | Allineare alla tabella della sezione 4 (stampa inclusa, isa catalog) |
-| Formulazione sulla tipografia | Da "lavori in una tipografia" a "tipografia partner" |
+| Profili competitor nuovi (tipografie online e locali, agenzie con print, automazione cataloghi) | **Fatto nella notte** (sezione 7 del file, solo aggiunte, come da tua richiesta di approfondire) |
+| Frase di posizionamento (sez. 5) | Da fare al tuo via: sostituire "Brand identity con mestiere da stampa e velocità da AI" con il nuovo claim |
+| Pacchetti (sez. 5) | Da fare al tuo via: allineare ai prezzi della sezione 4 (oggi lì ci sono le cifre della prima ricerca, es. Brand Completo 3.500-7.000 €) |
+| Formulazione sulla tipografia | Da fare al tuo via: da "lavori in una tipografia" a "tipografia partner" |
 
 ---
 
@@ -426,6 +428,33 @@ Focus: isa catalog (strumenti, limiti, concorrenti).
 **Lezioni**
 - Per ogni concorrente, controllare sia il prodotto sia i servizi: chi vende software spesso vende anche il "fatto per te".
 - I confronti tra plugin sono spesso scritti da un concorrente (Pagination, Catalogy): prezzi indicativi, da verificare sui siti dei produttori.
+
+### Revisione 5 (finale) · 9 dicembre 2026, 07:30
+Passaggio da revisore su tutto il documento e sulla ricerca competitor.
+
+**Incoerenze corrette**
+- *Sintesi (punto 2)* era rimasta alla prima versione ("ipotesi da verificare") e diceva ancora che le tipografie non offrono design: aggiornata con l'esito della revisione 2.
+- *Sintesi (punto 3)* diceva "aggiornati in minuti", la sezione 5 "in poche ore": allineato a "poche ore", più realistico per un servizio con controllo.
+- *Claim:* aggiunto l'obbligo di un sottotitolo distintivo, perché il claim da solo potrebbe usarlo anche una tipografia online.
+- *isa catalog, stampa:* "nello stesso preventivo" contraddiceva la regola della sezione 4 (stampa come voce separata): allineato.
+- *Preview 9.3:* indicato cosa è già stato aggiunto alla ricerca competitor e cosa resta da fare al tuo via.
+- *Clienti ideali di isa catalog:* marcati come ipotesi (non ci sono dati di domanda per settore).
+
+**Livello di evidenza delle parti principali**
+| Parte | Evidenza |
+|---|---|
+| Concorrenti (tipografie online, agenzie, automazione cataloghi) | Fonti pubbliche verificate (sezione 7 della ricerca competitor) |
+| Prezzi di stampa | Listini online "da", IVA esclusa: buoni come ordine di grandezza |
+| Prezzi dei pacchetti | Stime ragionate (backtest revisione 3), da tarare sui prezzi reali della tipografia partner |
+| Note fiscali | Guide pubbliche 2026: **da confermare con un commercialista** |
+| Domanda per isa catalog | Ipotesi: da validare con un caso dimostrativo e i primi contatti |
+
+**Sintesi delle lezioni della notte**
+1. Verificare sempre i dati fiscali sulla classificazione e sulle aliquote dell'anno corrente (errore ATECO in rev. 1).
+2. Un vantaggio si dichiara solo dopo aver cercato chi lo offre già, anche tra i grandi player online (rev. 2).
+3. I prezzi di stampa sono pubblici: niente ricarichi nascosti, il valore sta nella gestione della produzione (rev. 3).
+4. Chi vende software spesso vende anche il servizio: controllare entrambi (rev. 4).
+5. Dopo ogni revisione rileggere la sintesi iniziale: è la prima parte che resta indietro (rev. 5).
 
 ## Fonti
 - Pagination, *I 5 migliori plugin per cataloghi InDesign*: https://pagination.com/it/indesign-plugins-cataloghi/
