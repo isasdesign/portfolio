@@ -1,7 +1,7 @@
 # Riposizionamento isa design: dal design alla stampa, con l'AI
 
 **Per:** isa design (Isabel) · **Data:** 8 dicembre 2026
-**Stato:** analisi e **preview** · revisioni 1-2 (changelog in fondo, sezione 12). Nessun materiale esistente è stato modificato: le modifiche della sezione 9 si applicano solo dopo il tuo via.
+**Stato:** analisi e **preview** · revisioni 1-3 (changelog in fondo, sezione 12). Nessun materiale esistente è stato modificato: le modifiche della sezione 9 si applicano solo dopo il tuo via.
 
 ---
 
@@ -96,16 +96,18 @@ Semplice, concreto, dice subito "design + stampa + chiavi in mano". Funziona su 
 
 Prezzi **indicativi** per il mercato italiano, fascia premium, **stampa inclusa nelle quantità indicate** (da tarare sui listini reali della tipografia partner). Sempre "a partire da", mai a ore.
 
-| Pacchetto | Cosa include | Prezzo indicativo |
-|---|---|---|
-| **Start chiavi in mano** | Logo + varianti, palette, font, mini guida, biglietti da visita (500 pz) stampati e consegnati | da 1.500 € |
-| **Brand completo** | Strategia con brief guidato, identità completa, brand guidelines, kit stampa (biglietti, carta intestata, flyer, brochure) stampato, kit social | da 4.500 € |
-| **Brand + Sito** | Brand completo + sito one page costruito con Claude Code, online e con dominio | da 6.500 € |
-| **Packaging & etichette** | Design di linea (1-5 referenze), esecutivi, prova colore, prima tiratura | da 2.500 € + stampa a preventivo |
-| **isa catalog** (sezione 5) | Catalogo/listino automatizzato da Excel o gestionale, stampato e in PDF digitale | setup da 1.800 € + aggiornamenti |
-| **Eventi e fiere** | Roll-up, pannelli, brochure, inviti, badge, grande formato coordinati | da 1.200 € |
-| **Retainer "Brand sempre pronto"** | Social mensili, adattamenti, ristampe gestite, piccoli aggiornamenti | da 500 €/mese |
-| **Express** | Qualsiasi pacchetto in tempi dimezzati | +30-50% |
+| Pacchetto | Cosa include | Prezzo indicativo | Di cui stampa (stima, prezzi online "da") |
+|---|---|---|---|
+| **Start chiavi in mano** | Logo + varianti, palette, font, mini guida, biglietti da visita (500 pz) stampati e consegnati | da 1.500 € | 30-140 € (2-9%) |
+| **Brand completo** | Strategia con brief guidato, identità completa, brand guidelines, kit stampa (500 biglietti, 1.000 flyer A5, 500 brochure A5 16 pag.) stampato, kit social | da 4.500 € | 500-800 € (11-18%) |
+| **Brand + Sito** | Brand completo + sito one page costruito con Claude Code, online e con dominio | da 6.500 € | come sopra |
+| **Packaging & etichette** | Design di linea (1-5 referenze), esecutivi, prova colore | da 2.500 € | a preventivo (dipende da fustella, materiali, tiratura) |
+| **isa catalog** (sezione 5) | Catalogo/listino automatizzato da Excel o gestionale (fino a 32 pag. / 200 prodotti), PDF digitale + file di stampa | setup da 2.000 € + aggiornamenti | a parte: es. A4 32 pag. 1.000 copie da ~760 € |
+| **Eventi e fiere** | Roll-up, pannelli, brochure, inviti, badge, grande formato coordinati | da 1.200 € | a preventivo |
+| **Retainer "Brand sempre pronto"** | Social mensili, adattamenti, ristampe gestite, piccoli aggiornamenti | da 500 €/mese | ristampe a parte |
+| **Express** | Qualsiasi pacchetto in tempi dimezzati | +30-50% | — |
+
+**Come mostrare la stampa nel preventivo (revisione 3):** i prezzi di stampa online sono pubblici (MOO, PressUp, Pixartprinting), quindi il cliente può confrontarli. Meglio **non nascondere un ricarico** dentro il pacchetto: indica la stampa come voce separata (fatturata dalla tipografia o in nome e per conto, vedi sezione 8) e fai pagare il valore vero, cioè **gestione della produzione**: scelta di carte e finiture, prova colore, controllo in macchina, consegna. Puoi esprimerla come voce fissa o come 10-15% del costo di stampa.
 
 **Cosa rende premium l'offerta (da scrivere nei preventivi):**
 - un solo preventivo con design + stampa + consegna;
@@ -154,9 +156,10 @@ Produttori e artigiani con listino (arredo, alimentare, vino, cosmetica, ferrame
 ### Prezzo indicativo
 | Voce | Prezzo |
 |---|---|
-| Setup (analisi dati + template + prima generazione, fino a ~200 prodotti) | da 1.800 € |
+| Setup (analisi dati + template + prima generazione, fino a ~200 prodotti / 32 pagine) | da 2.000 € |
 | Prodotti oltre i 200 / versioni linguistiche aggiuntive | a preventivo |
-| Aggiornamento (nuovi prezzi o prodotti, rigenerazione, controllo) | da 250 € a uscita |
+| Aggiornamento solo prezzi (rigenerazione + controllo) | da 250 € a uscita |
+| Aggiornamento con nuovi prodotti, foto e testi | da 450 € a uscita |
 | Abbonamento annuale (fino a 4 aggiornamenti + 1 ristampa gestita) | da 1.500 €/anno |
 | Stampa | secondo tiratura, nello stesso preventivo |
 
@@ -362,7 +365,38 @@ Focus: concorrenti italiani per "design + stampa". Aggiunta la sezione 7 alla ri
 - Prima di dichiarare un vantaggio, cercare chi lo offre già tra i grandi player online, non solo tra i freelance.
 - I prezzi delle agenzie su Clutch sono in dollari e auto-dichiarati: usarli come ordine di grandezza.
 
+### Revisione 3 · 9 dicembre 2026, 01:30
+Focus: backtest dei prezzi dei pacchetti contro listini di stampa reali e prezzi dei competitor.
+
+**Dati raccolti**
+| Voce | Riferimento trovato | Fonte |
+|---|---|---|
+| Biglietti da visita | MOO Classic: 400 pz 109,80 €, 600 pz 164,70 € (IVA incl.); tipografie online molto più basse | MOO |
+| Brochure / cataloghi | PressUp: A4 16 pag. 500 copie da 324 €; A4 32 pag. 1.000 copie da 762 €; A5 24 pag. 2.000 copie da 611 €; A4 48 pag. 500 copie da 800 € (IVA esclusa) | PressUp |
+| Design catalogo (marketplace) | Fiverr: "a partire da" 5-180 $ | Fiverr |
+| Packaging designer IT (freelance) | Upwork: 35-65 $/h | Upwork |
+| Agenzie branding + print | Progetto minimo 1.000-10.000 $+, 50-199 $/h | Clutch (rev. 2) |
+| Brand identity Italia | Junior 1.500-3.500 €, senior 5.000-15.000 € | CentroFiscale (ricerca competitor) |
+
+**Esito del backtest**
+- *Start (1.500 €) e Brand completo (4.500 €):* coerenti. La stampa pesa poco (2-18%), quindi il prezzo resta un prezzo di design; Brand completo si colloca tra la fascia junior e senior, giusto per 8 anni di esperienza.
+- *isa catalog:* il setup a 1.800 € era basso per un lavoro che include pulizia dati, template e prima generazione di ~32 pagine. **Corretto a 2.000 €** con limite esplicito (200 prodotti / 32 pagine) e aggiornamenti su due livelli (250 € solo prezzi, 450 € con nuovi prodotti). La stampa ora è sempre a parte, con un esempio reale.
+- *Packaging (2.500 €):* pari a circa 40-60 ore alle tariffe freelance italiane; coerente con un'offerta premium e molto sotto le soglie d'agenzia.
+- *Retainer (500 €/mese):* coerente con la ricerca (400-900 €/mese). Attenzione: MOO vende "designer a chiamata" a 130-600 €/anno, quindi il retainer va venduto su strategia e coerenza, non su "piccole modifiche".
+- *Aggiunta la colonna "di cui stampa"* alla tabella della sezione 4 e una regola su come mostrare la stampa nel preventivo.
+
+**Errori corretti**
+- Il pacchetto isa catalog compariva con "stampato" incluso ma senza quantità: ambiguo. Ora stampa separata con esempio.
+
+**Lezioni**
+- I prezzi di stampa online sono pubblici: qualsiasi ricarico nascosto è verificabile dal cliente. Il valore va spostato sulla gestione della produzione.
+- Le fonti di prezzo della stampa sono "da" e IVA esclusa: indicarlo sempre.
+
 ## Fonti
+- MOO, *Biglietti da visita Classic*: https://www.moo.com/it/business-cards/original
+- PressUp, *Stampa cataloghi aziendali online 2026*: https://pressup.it/stampa-cataloghi-riviste-brochure-online
+- Fiverr, *Design di cataloghi*: https://it.fiverr.com/categories/graphics-design/catalog-design
+- Upwork, *Packaging designers in Italia*: https://www.upwork.com/hire/packaging-designers/it/
 - Lithos, *EasyCatalog*: https://lithos.it/easycatalog
 - CentroFiscale, *Partita IVA web designer e grafico 2026*: https://centrofiscale.com/partita-iva-web-designer-grafico-2026/
 - Fiscal Focus, *Forfettari. Le spese in nome e per conto non concorrono al plafond*: https://www.fiscal-focus.it/quotidiano/il-quotidiano/articoli-fisco/forfettari-le-spese-in-nome-e-per-conto-non-concorrono-al-plafond,3,110477
